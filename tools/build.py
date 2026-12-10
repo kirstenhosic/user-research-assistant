@@ -17,6 +17,15 @@ Reads every Markdown file under core/ in a fixed order and writes:
                                          and Gemini all accept
   .claude/skills/magpie/                 the same skill, where Claude Code
                                          finds it when this repo is open
+  adapters/skill/magpie-<job>/           one focused skill per job (analyze,
+  .claude/skills/magpie-<job>/           draft a guide, report, ...), for
+                                         researchers who want one job done
+                                         rather than a whole study. Each
+                                         carries the same files as the full
+                                         skill, with a SKILL.md that starts
+                                         from that job (see FOCUSED)
+  adapters/zips/magpie-<job>.zip         each focused skill, zipped like
+                                         magpie.zip
   magpie.zip                             the skill folder's contents, zipped
                                          with SKILL.md at the top, for people
                                          who download Magpie and upload it
@@ -35,6 +44,7 @@ written by hand and point at the skill folder.
 
 from __future__ import annotations
 
+import json
 import re
 import shutil
 import zipfile
@@ -45,6 +55,11 @@ CORE = ROOT / "core"
 GENERIC = ROOT / "adapters" / "generic"
 SKILL = ROOT / "adapters" / "skill" / "magpie"
 CLAUDE_LOCAL = ROOT / ".claude" / "skills" / "magpie"
+# Focused skills go beside the full one: adapters/skill/magpie-analyze/ and
+# .claude/skills/magpie-analyze/, with zips in adapters/zips/.
+SKILLS_DIR = ROOT / "adapters" / "skill"
+CLAUDE_SKILLS_DIR = ROOT / ".claude" / "skills"
+FOCUSED_ZIPS = ROOT / "adapters" / "zips"
 ZIP = ROOT / "magpie.zip"
 GEMINI_ZIP = ROOT / "magpie-gemini.zip"
 COPILOT_ZIP = ROOT / "magpie-copilot.zip"
@@ -136,9 +151,10 @@ SKILL_INTRO = f"""# Magpie
 {CREDIT}
 
 If asked which version this is, give the date above and follow
-`operating.md`, "Which version this is". If another Magpie skill is
-installed, tell the researcher they have two copies and should keep only
-the newer one.
+`operating.md`, "Which version this is". If a second skill named
+`magpie` is installed, tell the researcher they have two copies and
+should keep only the newer one. The focused skills named `magpie-` and
+a job are not copies: they start from one job, with these same files.
 
 Follow `operating.md` in every conversation; it's the rules, including which
 ones the researcher can override. Once started, Magpie runs for the rest of
@@ -159,6 +175,126 @@ coded line by line.
 `scripts/make_sheet.py` builds the note-taking and analysis sheets as Excel
 files, for the team to edit together (`operating.md`, "Files for the
 team"). Run them with Python when you can and say so when you can't.
+
+"""
+
+
+# The focused skills: one job each, for a researcher who wants to pick the
+# help they need rather than run a whole study. Each entry is
+# (name, job, start, description):
+#   name         the skill's name, magpie- and the job
+#   job          a short phrase for the "Magpie is on for this job" line
+#   start        the core files the job starts from, first one first
+#   description  what the skill does and when to use it; this is all the
+#                assistant sees when choosing a skill, so it names the
+#                words a researcher would use
+# Every focused skill carries all the core files, as the full skill does,
+# because the stage files point to methods, checks and templates all over
+# the core; the assistant opens only the ones it needs. What differs is
+# SKILL.md, which starts from the job and follows operating.md, "Running
+# as a focused skill".
+FOCUSED = [
+    (
+        "magpie-find-opportunities",
+        "find research opportunities",
+        ["stages/01-find-opportunities.md", "templates/opportunity-brief.md"],
+        "Find user research worth proposing when there's no ask yet, and write a one-page opportunity brief for a PM or leadership. Use when a researcher wants to spot gaps, propose a study, or pitch research. Part of Magpie.",
+    ),
+    (
+        "magpie-check-evidence",
+        "check what we already know",
+        ["stages/02-check-existing-evidence.md", "evidence/where-to-look.md", "methods/evidence-review.md"],
+        "Find out what an organization already knows before running new research: past studies, analytics, support tickets, reviews. Use when someone asks \"do we already know this?\", wants a desk review or evidence review, or wants to avoid a redundant study. Part of Magpie.",
+    ),
+    (
+        "magpie-frame-problem",
+        "frame the problem",
+        ["stages/03-frame-the-problem.md", "checks/research-questions.md", "checks/hypotheses.md"],
+        "Turn a vague research ask into the decision it serves, the business reason and sharp research questions and hypotheses. Use when someone needs to scope a study, write research questions, or check the ones they have. Part of Magpie.",
+    ),
+    (
+        "magpie-choose-method",
+        "choose the research method",
+        ["stages/04-choose-the-approach.md", "lenses/minimum-viable-rigor.md"],
+        "Pick the cheapest user research method that can answer the question well enough for the decision: interviews, usability tests, surveys, diary studies, card sorts, concept tests and more. Use when someone asks which method to use or how much research is enough. Part of Magpie.",
+    ),
+    (
+        "magpie-plan-study",
+        "plan the study",
+        ["stages/05-plan-the-study.md", "templates/research-plan.md", "checks/ethics-and-consent.md"],
+        "Write a user research plan: participants and recruiting, sessions, timeline, consent and how participants are protected. Use when someone asks for a research plan or a recruiting and consent plan. Part of Magpie.",
+    ),
+    (
+        "magpie-draft-guide",
+        "draft the guide or survey",
+        ["stages/06-draft-the-guide.md", "checks/guide-wording.md", "checks/survey-wording.md"],
+        "Draft or check what participants will see: an interview guide, usability test script, survey, diary prompts, focus group guide or concept test, free of leading questions. Use when someone asks for a discussion guide, test script or survey, or wants one reviewed. Part of Magpie.",
+    ),
+    (
+        "magpie-analyze",
+        "analyze the research",
+        ["stages/07-analyze.md", "checks/claim-strength.md", "lenses/confidence-and-priority.md", "templates/analysis-sheet.md"],
+        "Analyze user research material (interview transcripts, session notes, diary entries, survey open-ends, support tickets) into findings with receipts: who said it, how strong the evidence is, and what cuts against it. Use when someone has transcripts or notes and wants themes, synthesis or findings. Part of Magpie.",
+    ),
+    (
+        "magpie-report",
+        "read out and report",
+        ["stages/08-read-out-and-report.md", "templates/readout.md", "templates/report.md", "checks/release.md"],
+        "Turn research findings into a readout deck and report a product team will act on, with how sure we are and what to do next. Use when someone needs to write up research, build a readout, or share findings with stakeholders. Part of Magpie.",
+    ),
+    (
+        "magpie-review",
+        "run an independent review",
+        ["review/independent-review.md", "review/question-review.md"],
+        "Run a fresh, independent review of research findings, a report or a readout deck against the source material, or of an interview guide or survey against the research questions. Use when someone wants a second pair of eyes or a check for overclaiming before sharing. Part of Magpie.",
+    ),
+    (
+        "magpie-workshop",
+        "plan a stakeholder workshop",
+        ["workshops/stakeholder-workshops.md", "templates/workshop-agenda.md", "templates/workshop-summary.md"],
+        "Plan and write up a working session with PMs, designers and engineers: kickoff, assumption mapping, synthesis or prioritization. Use when someone wants a research workshop agenda or summary. Part of Magpie.",
+    ),
+    (
+        "magpie-personas-journeys",
+        "build personas or a journey map",
+        ["methods/journey-maps-and-personas.md", "templates/persona.md", "templates/journey-map.md"],
+        "Build personas or a journey map from real research findings, with the evidence behind each part. Use when someone asks for a persona, a customer journey map or an experience map. Part of Magpie.",
+    ),
+    (
+        "magpie-impact-check",
+        "check the impact of research",
+        ["impact/impact-check.md", "templates/impact-log.md"],
+        "Look back at what user research changed, gather the evidence and say it honestly, for an impact log, a review or a promotion case. Use when a researcher wants to show or measure the impact of their research. Part of Magpie.",
+    ),
+]
+
+FOCUSED_INTRO = """# Magpie: {job}
+
+{credit}
+
+This is a focused Magpie skill, for one job: {job}.
+
+Follow `operating.md` in every conversation; it's the rules, including which ones the
+researcher can override. Its section "Running as a focused skill" says
+how this skill differs from the full Magpie: do this job, ask for what
+it rests on, and don't walk the researcher through the other stages
+unless they ask. Read `voice.md` once for tone.
+
+Start from these files, first one first, and from the methods, checks
+and templates they point to. Work from the files rather than from memory
+of them; the specifics live there.
+
+{start}
+
+If asked which version this is, give the date above and follow
+`operating.md`, "Which version this is". Other skills named `magpie-`
+and a job, and the full `magpie` skill, are Magpie too; only a second
+copy with a different version date is a problem.
+
+{scripts}
+## Every file in this skill
+
+File names are relative to this folder.
 
 """
 
@@ -294,34 +430,81 @@ def build_generic(files: list[Path]) -> None:
     shutil.copyfile(ROOT / "LICENSE", GENERIC / "LICENSE.txt")
 
 
-def build_skill(files: list[Path]) -> None:
-    """One skill folder in the SKILL.md format the three platforms share."""
-    reset(SKILL)
-    index = []
-    for path in files:
-        name = flat_name(path)
-        copy_with_credit(path, SKILL / name, scripts=True)
-        index.append(f"- `{name}`: {first_line_after_title(path)}")
-    (SKILL / "sources.md").write_text(sources_text() + FOOTER, encoding="utf-8")
+def skill_index(files: list[Path]) -> list[str]:
+    """SKILL.md's list of files, one line each with what the file is for."""
+    index = [f"- `{flat_name(path)}`: {first_line_after_title(path)}" for path in files]
     index.append("- `sources.md`: The published work Magpie's rules draw on, by code (S42), with authors, year, title and link.")
+    return index
 
-    skill = SKILL_FRONTMATTER + "\n" + SKILL_INTRO + "\n".join(index) + "\n"
-    (SKILL / "SKILL.md").write_text(skill, encoding="utf-8")
+
+def write_skill_folder(target: Path, files: list[Path], skill_md: str) -> None:
+    """A skill folder: SKILL.md, the core files with flat names, scripts/."""
+    reset(target)
+    for path in files:
+        copy_with_credit(path, target / flat_name(path), scripts=True)
+    (target / "sources.md").write_text(sources_text() + FOOTER, encoding="utf-8")
+    (target / "SKILL.md").write_text(skill_md, encoding="utf-8")
     # Gemini refuses a skill upload with any file that has no extension,
     # so the license goes in as LICENSE.txt.
-    shutil.copyfile(ROOT / "LICENSE", SKILL / "LICENSE.txt")
+    shutil.copyfile(ROOT / "LICENSE", target / "LICENSE.txt")
 
-    scripts = SKILL / "scripts"
+    scripts = target / "scripts"
     scripts.mkdir()
     checks = ROOT / "tools" / "checks"
     for script in sorted(checks.glob("*.py")) + sorted((ROOT / "tools" / "export").glob("*.py")):
         shutil.copyfile(script, scripts / script.name)
+
+
+def build_skill(files: list[Path]) -> None:
+    """One skill folder in the SKILL.md format the three platforms share."""
+    skill = SKILL_FRONTMATTER + "\n" + SKILL_INTRO + "\n".join(skill_index(files)) + "\n"
+    write_skill_folder(SKILL, files, skill)
 
     # The same skill inside the repo's own .claude/ folder, so opening this
     # repo in Claude Code makes Magpie available without copying anything.
     if CLAUDE_LOCAL.exists():
         shutil.rmtree(CLAUDE_LOCAL)
     shutil.copytree(SKILL, CLAUDE_LOCAL)
+
+
+def focused_skill_md(name: str, job: str, start: list[str], description: str, files: list[Path]) -> str:
+    """SKILL.md for one focused skill: its job, where it starts, every file."""
+    if not name.startswith("magpie-") or not re.fullmatch(r"[a-z0-9-]{1,64}", name):
+        raise SystemExit(f"focused skill name {name!r} must be magpie- and a job, lowercase with hyphens")
+    if len(description) > 1024:
+        raise SystemExit(f"{name}: description is {len(description)} characters; skills allow 1024")
+    lines = []
+    for entry in start:
+        path = CORE / entry
+        if not path.is_file():
+            raise SystemExit(f"{name}: core/{entry} doesn't exist; update FOCUSED in tools/build.py")
+        lines.append(f"- `{flat_name(path)}`: {first_line_after_title(path)}")
+    # Quoted, so a colon or a quote in the description can't break the YAML.
+    frontmatter = f"---\nname: {name}\ndescription: {json.dumps(description)}\n---\n\n"
+    intro = FOCUSED_INTRO.format(job=job, credit=CREDIT, start="\n".join(lines), scripts=SCRIPTS_PARAGRAPH)
+    return frontmatter + intro + "\n".join(skill_index(files)) + "\n"
+
+
+def build_focused(files: list[Path], skills_dir: Path, claude_dir: Path | None, zips_dir: Path | None) -> None:
+    """Every focused skill, beside the full one, plus a zip of each."""
+    if zips_dir is not None:
+        reset(zips_dir)
+    # A focused skill taken out of FOCUSED shouldn't linger in the folders.
+    names = {name for name, *_ in FOCUSED}
+    for folder in [skills_dir] + ([claude_dir] if claude_dir is not None else []):
+        for old in folder.glob("magpie-*"):
+            if old.is_dir() and old.name not in names:
+                shutil.rmtree(old)
+    for name, job, start, description in FOCUSED:
+        target = skills_dir / name
+        write_skill_folder(target, files, focused_skill_md(name, job, start, description, files))
+        if claude_dir is not None:
+            local = claude_dir / name
+            if local.exists():
+                shutil.rmtree(local)
+            shutil.copytree(target, local)
+        if zips_dir is not None:
+            build_zip(target, zips_dir / f"{name}.zip")
 
 
 SCRIPTS_PARAGRAPH = """`scripts/quote_check.py`, `scripts/count_check.py`,
@@ -495,10 +678,12 @@ def main() -> None:
     files = core_files()
     build_generic(files)
     build_skill(files)
+    build_focused(files, SKILLS_DIR, CLAUDE_SKILLS_DIR, FOCUSED_ZIPS)
     build_zip(SKILL, ZIP)
     write_zip(gemini_files(), GEMINI_ZIP)
     write_zip(copilot_files(), COPILOT_ZIP)
-    print(f"Built adapters/generic, adapters/skill, .claude/skills, magpie.zip, magpie-gemini.zip and magpie-copilot.zip from {len(files)} core file(s):")
+    print(f"Built adapters/generic, adapters/skill, .claude/skills, adapters/zips, magpie.zip, magpie-gemini.zip and magpie-copilot.zip from {len(files)} core file(s):")
+    print(f"  {len(FOCUSED)} focused skills: " + ", ".join(name for name, *_ in FOCUSED))
     for path in files:
         print(f"  core/{path.relative_to(CORE)}")
 

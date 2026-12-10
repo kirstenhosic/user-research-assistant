@@ -4,6 +4,33 @@ The skill folder is `adapters/skill/magpie/`. It's a standard Claude skill:
 `SKILL.md` with `name` and `description` in the frontmatter, the core files
 beside it, and the code checks in `scripts/`.
 
+## Pick one job: the focused skills
+
+Besides the full `magpie` skill, which runs a whole study, Magpie comes
+as focused skills you can install and call on their own:
+
+| Skill | Does |
+| --- | --- |
+| `magpie-find-opportunities` | Find research worth proposing; write an opportunity brief |
+| `magpie-check-evidence` | Find out what's already known before a new study |
+| `magpie-frame-problem` | Turn an ask into a decision and research questions |
+| `magpie-choose-method` | Pick the method that fits the decision |
+| `magpie-plan-study` | Write the research plan, recruiting and consent |
+| `magpie-draft-guide` | Draft or check an interview guide, test script or survey |
+| `magpie-analyze` | Turn transcripts and notes into findings with receipts |
+| `magpie-report` | Write the readout and report |
+| `magpie-review` | Run an independent review of findings, a report or a guide |
+| `magpie-workshop` | Plan or write up a stakeholder workshop |
+| `magpie-personas-journeys` | Build personas or a journey map from findings |
+| `magpie-impact-check` | Show what your research changed |
+
+Each one does its job and stops; it doesn't walk you through the other
+stages unless you ask. Each folder is self-contained: it carries all of
+Magpie's files, so it works installed on its own. Install the ones you
+want the same way as the full skill, from `adapters/skill/magpie-<job>/`
+or `adapters/zips/magpie-<job>.zip`, into `~/.claude/skills/magpie-<job>/`.
+In this repo they're already in `.claude/skills/`.
+
 ## Claude Code
 
 - **In this repo:** nothing to do. The same folder is at
