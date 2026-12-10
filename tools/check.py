@@ -63,17 +63,45 @@ def check_build_fresh() -> None:
             files = build.core_files()
             build.build_generic(files)
             build.build_skill(files)
+            build.build_focused(files, tmp / "focused", tmp / "focused-local", None)
         finally:
             build.GENERIC, build.SKILL, build.CLAUDE_LOCAL = saved
-        for fresh, committed in [
+        pairs = [
             (tmp / "generic", build.GENERIC),
             (tmp / "skill", build.SKILL),
             (tmp / "local", build.CLAUDE_LOCAL),
-        ]:
+        ]
+        for name, *_ in build.FOCUSED:
+            pairs.append((tmp / "focused" / name, build.SKILLS_DIR / name))
+            pairs.append((tmp / "focused-local" / name, build.CLAUDE_SKILLS_DIR / name))
+        for fresh, committed in pairs:
+            if not committed.is_dir():
+                fail(f"{committed.relative_to(ROOT)} is missing; run python3 tools/build.py")
+                continue
             diff = trees_differ(fresh, committed)
             if diff:
                 fail(f"{committed.relative_to(ROOT)} is stale; run python3 tools/build.py ({diff})")
     check_zip_fresh()
+    check_focused_zips_fresh()
+
+
+def check_focused_zips_fresh() -> None:
+    """Each focused skill's zip holds exactly its folder, and no others are left."""
+    expected = {f"{name}.zip" for name, *_ in build.FOCUSED}
+    present = {p.name for p in build.FOCUSED_ZIPS.glob("*.zip")} if build.FOCUSED_ZIPS.is_dir() else set()
+    for extra in sorted(present - expected):
+        fail(f"adapters/zips/{extra} isn't a focused skill; run python3 tools/build.py")
+    for name, *_ in build.FOCUSED:
+        target = build.FOCUSED_ZIPS / f"{name}.zip"
+        if not target.exists():
+            fail(f"adapters/zips/{name}.zip is missing; run python3 tools/build.py")
+            continue
+        with zipfile.ZipFile(target) as zf:
+            zipped = {n: zf.read(n) for n in zf.namelist()}
+        folder = build.SKILLS_DIR / name
+        files = {p.relative_to(folder).as_posix(): p.read_bytes() for p in folder.rglob("*") if p.is_file()}
+        if zipped != files:
+            fail(f"adapters/zips/{name}.zip is stale; run python3 tools/build.py")
 
 
 def check_zip_fresh() -> None:

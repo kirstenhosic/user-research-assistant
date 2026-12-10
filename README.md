@@ -122,6 +122,11 @@ I install a skill from a zip file?"* or *"How do I open a folder here?"*
 Each tool works a little differently, and it can walk you through its
 own way.
 
+**Only need one thing?** Magpie also comes as focused skills, one per
+job, such as `magpie-analyze` for turning transcripts into findings or
+`magpie-draft-guide` for an interview guide or survey. Each works on its
+own. See the list in [adapters/claude/README.md](adapters/claude/README.md#pick-one-job-the-focused-skills).
+
 ### Pick your AI tool
 
 Magpie works best in an **agent tool**, such as Claude Code, OpenAI
