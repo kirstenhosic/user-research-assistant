@@ -17,6 +17,18 @@ they struggle. Moderated (you're there) or unmoderated (a tool records them).
 - The question is about desirability or value, not usability. Test the
   concept instead.
 
+## What it can't tell you
+
+Put these lines in the plan's Approach section as written.
+
+- **Whether people want it or will use it.** People try hard at a task
+  you give them. Completing it says it can be done, not that it's worth
+  doing.
+- **How common a problem is,** from a moderated round of five. It shows
+  that a problem exists and why.
+- **What happens in real use.** Scripted tasks on test data in a session
+  aren't their own work, data or interruptions.
+
 ## Sample
 
 - Moderated: five people from one user group find most of the problems.
@@ -45,6 +57,17 @@ they struggle. Moderated (you're there) or unmoderated (a tool records them).
   Five people can show problems but can't give you a rate.
 - Recruit people who would actually do these tasks.
 
+## Recruiting reality
+
+Find out how the team reaches these people and how long it took last
+time before committing to a date. Through gatekeepers (account managers,
+a customer council), expect weeks and a sample shaped by who they pick;
+name a second route, such as an invitation shown in the product. Busy
+specialists need short, tight sessions. People who do the same job
+elsewhere are a fair stand-in when the tasks don't need the
+participant's own data or account; label them in the plan and the
+findings.
+
 ## Session shape (moderated, 30 to 60 minutes)
 
 1. Opening: we're testing the design, not you. Think aloud. There are no
@@ -55,7 +78,11 @@ they struggle. Moderated (you're there) or unmoderated (a tool records them).
    rating?", then what they expected to happen. See "Follow-up questions"
    below.
 5. Debrief: go back to the moments that mattered, then overall
-   impressions, anything missing, thanks.
+   impressions, thanks.
+
+About 4 to 6 tasks fit in 45 minutes and 6 to 8 in 60, with time to
+probe after each. More tasks means less "why", and the why is what a
+moderated test is for.
 
 ## Remote, moderated
 
@@ -114,10 +141,19 @@ points that change the test itself:
 
 ## What makes it good
 
-- Tasks have a written success criterion before the session.
+- Each task is a scenario with a goal and a reason, in the user's words,
+  with no labels from the screen: "Your release failed and you want to
+  know why before your 3 pm standup."
+- Tasks have a written success criterion before the session, and the
+  point where the moderator calls the task stuck, so notes compare.
+- After a warm-up task, the riskiest task comes first, while people are
+  fresh.
 - Tasks are realistic and in a realistic order.
 - The moderator doesn't help. "What would you do if I weren't here?"
 - Observers take notes against the tasks, not freeform.
+- The script ends with a moderator reminders block: don't help, answer a
+  question with a question, probe judgment words ("what do you mean by
+  easy?"), wait a few seconds after they stop talking.
 - Severity is rated per issue on three things: how many hit it (frequency),
   how hard it was to get past (impact), and whether it would keep bothering
   people or only the first time (persistence).
@@ -180,6 +216,18 @@ them after the task, not during it, so you don't change what happens.
 
 A participant's rating and what they did can disagree. Someone who failed
 the task may still rate it easy. Report both; what they did comes first.
+
+## What each partner can act on
+
+Before the script is final, check that the tasks and follow-ups will give
+each partner something to act on:
+
+- **Design:** where and why each task broke, with the screen and the
+  participant's words.
+- **Engineering:** errors, slowness or data problems seen, and the setup
+  that caused them.
+- **Product:** which breaks block the outcome the decision is about, and
+  how severe each is.
 
 ## Analysis
 
@@ -278,8 +326,11 @@ technology, unfamiliarity or poor design; focus on barriers over time on
 task; combine with a conformance evaluation; don't generalize from a few;
 report scope, methods and participants). Session timings, probing after
 rather than during the task, the debrief, and the pitfalls: practitioner
-judgment.
+judgment. What it can't tell you, recruiting reality, the task counts, the
+stuck point, the reminders block and what each partner can act on:
+practitioner judgment, informed by the 2026-12-23 comparison with Dr.
+Morgan's usability guidance.
 
 ---
 
-Part of Magpie version 2026-11-20, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.
+Part of Magpie version 2026-12-23, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.

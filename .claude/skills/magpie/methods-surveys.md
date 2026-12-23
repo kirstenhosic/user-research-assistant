@@ -18,6 +18,41 @@ behavior or need is.
 - You can't get enough answers to analyze. Check this first; see "Can it
   get enough answers?" below.
 
+## Can a survey support the claim?
+
+Before the viability sum, and long before any wording, check that a
+survey is the right tool for what the team wants to say at the end.
+
+1. **Write the claim first.** What will the team say when it's done
+   ("about a third of trial admins never invite a teammate"; "admins in
+   larger companies rate setup lower")? Which result would change what
+   they do? A survey for learning, with no decision yet, is fine; say so
+   instead of inventing a threshold.
+2. **Can people answer it?** Each central question needs people who
+   know the answer, can recall it for a stated period, and can say it in
+   the options given. How easy people find something is a perception;
+   whether they can do it needs a task, and what they'll do later needs
+   checking against what they did.
+3. **Match the design to the claim.** Attitudes or reported experience:
+   a survey can fit. What people do: look for logs or observation first.
+   Categories nobody knows yet: explore first, then count. The effect of
+   a product change: an experiment, with the survey measuring the
+   outcome; asking people what caused a change doesn't isolate it. Don't
+   decide from the words "what" or "why" alone.
+4. **Who it reaches.** Keep apart the people the claim is about, the
+   people you can invite, the people who answer and the answers you'll
+   use. A large sample or a high response rate doesn't show the right
+   people answered.
+5. **Enough answers.** The sum below. There's no default sample of 400:
+   the number comes from what the claim needs.
+6. **Ready to pilot isn't enough evidence.** A survey can be well built
+   and still not support the claim; say which one you're judging.
+
+The check ends in one of five places: plan the survey; plan it with
+conditions (named); pair it with another method, with the order and
+what each part answers; use another approach; or ask the team to clarify
+the claim first. Say which, and why, in a line.
+
 ## Can it get enough answers?
 
 Before writing a single item, do this sum. It's the first question in
@@ -280,7 +315,9 @@ a confidence interval is set by the confidence level, the variability
 and the sample size; to cut the margin in half you need about four
 times the sample). Sample size rule of thumb ("a few hundred"), the
 ten-minute limit and the survey shape: practitioner judgment.
+Can a survey support the claim: adapted from the OUR.ai WG-04 survey
+suitability gate (S110), CC BY 4.0, with changes.
 
 ---
 
-Part of Magpie version 2026-11-20, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.
+Part of Magpie version 2026-12-23, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.

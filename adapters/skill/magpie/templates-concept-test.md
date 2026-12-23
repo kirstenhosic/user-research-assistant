@@ -82,7 +82,7 @@ what they'd give up for it instead.*
 ## Comparing (5 min)
 
 8. If you could only have one of these, which, and why?
-9. What's missing from all of them?
+9. What would you still have to do some other way, with any of them?
 
 ## Close (3 min)
 
@@ -123,4 +123,4 @@ Not read aloud.
 
 ---
 
-Part of Magpie version 2026-11-20, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.
+Part of Magpie version 2026-12-23, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.

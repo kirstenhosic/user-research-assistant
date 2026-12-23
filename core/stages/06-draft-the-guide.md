@@ -55,6 +55,21 @@ instrument it is (interview, usability test, survey or diary).
    shift our focus to how you set up your team."). Short sentences the
    moderator can read aloud as written, not headings or notes. Survey and
    diary intros and section openers get the same plain, friendly voice.
+   **Fit the count to the session** before writing the wording. Count
+   the main questions or tasks (follow-ups don't count) against the
+   session length: for interviews about 4 to 6 in 30 minutes, 6 to 8 in
+   45 and 8 to 12 in 60; for usability tests 4 to 6 tasks in 45 minutes
+   and 6 to 8 in 60 (`methods/interviews.md`, "How many questions fit").
+   Over the range, cut to the questions that serve the primary question
+   and the hypotheses, move the rest to "Nice to have", and say in a line
+   what moved. Follow the method guide's "Writing the guide": open main
+   questions with Tell me about, Explain, Describe or Walk me through;
+   enter each topic through a recent episode with a time bound; ask
+   about their work before showing anything, and put a prototype or
+   concept section last, labeled as reactions; never ask the participant
+   to design. Check the method guide's "What each partner can act on"
+   against the draft, and end the guide with the moderator reminders
+   block.
 3. **Fit it to the product.** Base tasks and scenarios on what the
    product does and the part under study (Product section, if filled, or
    what the researcher has told you), so they match what participants can
@@ -63,14 +78,14 @@ instrument it is (interview, usability test, survey or diary).
    prototype, say in the moderator notes what works and what doesn't.
 4. **Show the map and invite a counter** (`operating.md`, "Show the
    reasoning"). Under the draft, a short table: each question or task,
-   the research question it serves, and why it sits where it does (easy
-   before hard, what they did before what they think, general before
-   specific, sensitive late, tasks ordered so one doesn't give away the
-   next). Then, as an optional item in the questions section: "Would you
-   order it differently or cut something, and why? I'll rework it with
-   your reasoning. (optional)" A counter is new input: rework the guide
-   with their reasoning, or say in a line or two why you'd keep it. Their
-   call stands.
+   the research question it serves, its tag (behavior, context or
+   prediction), and why it sits where it does (easy before hard, what
+   they did before what they think, general before specific, sensitive
+   late, anything shown last, tasks ordered so one doesn't give away the
+   next). Then, with this first draft only, one optional item naming the
+   call you're least sure of and inviting a counter on it. Answer a
+   counter as `operating.md`, "When the researcher pushes back", says.
+   Their call stands.
 5. **Run the wording check.** Use `checks/guide-wording.md` for interviews,
    tests, focus groups, concept tests and diary prompts, and
    `checks/survey-wording.md` for surveys. Fix what it catches and say what
@@ -126,6 +141,9 @@ Always raise a leading, loaded or double-barreled question, even at "light".
 ## Exit criteria
 
 - Every item maps to a research question.
+- The main questions or tasks fit the session length, a section that
+  shows something comes last, and the moderator reminders block is
+  there.
 - Wording check run and fixes made.
 - Question review run and each point fixed or answered, and the status
   line shows it as done. If the researcher is running it in another chat
@@ -145,7 +163,8 @@ Always raise a leading, loaded or double-barreled question, even at "light".
 - Asking people to predict their future behavior ("would you use…?") when
   you could ask about their past behavior.
 - Questions that are really the product team's hopes with a question mark.
-- A guide so long the best material comes after the participant is tired.
+- A guide so long the best material comes after the participant is tired,
+  or so full that the moderator skips the probes to get through it.
 - No probes, so every answer stays at the surface.
 - Topic headings with no spoken line, so the moderator improvises the
   transition or skips it and the participant is jolted from one subject to

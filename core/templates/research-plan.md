@@ -40,7 +40,16 @@ What the team believes now, and what we'd need to see to change our minds.
 - **Method:** [method]
 - **Why:** [two sentences]
 - **What we will have at the end:** [one line, in words anyone could repeat]
-- **What it won't tell us:** [trade-offs]
+- **Options weighed:**
+
+  | Option | What we'd have at the end | What it can't answer | Main risk | Fits time, budget and access? |
+  | --- | --- | --- | --- | --- |
+  | [recommended] | | | | |
+  | [backup] | | | | |
+  | Decide on what we have now | | | | |
+
+- **What it won't tell us:** [the method guide's "What it can't tell you" lines, as written, plus any trade-offs]
+- **What we'd need to see to choose each option:** [one line per decision option, written before the sessions]
 - **Why this is enough for the risk:** [one line; any cut made for time or budget and what it costs]
 - **Partner data:** [team, what, status]
 
@@ -51,6 +60,7 @@ What the team believes now, and what we'd need to see to change our minds.
 - **Who's excluded and why:** [criteria]
 - **Known gaps in the sample:** [groups missing, and whether it matters]
 - **Recruiting:** [source, screener, incentive]
+- **How long recruiting takes and who picks:** [from last time; any bias from who chooses; the second route if this one slips; any stand-ins, labeled]
 - **Participant quality:** [fraud risk for this source; what disqualifies a participant; how they're replaced]
 
 ## Timeline
@@ -85,3 +95,6 @@ Includes every skipped challenge from the study record.
 
 - [Readout on [date]: findings, confidence, recommendations]
 - [Report, library entries, partner summaries]
+- **Product will be able to act on:** [ ]
+- **Design will be able to act on:** [ ]
+- **Engineering will be able to act on:** [ ]
