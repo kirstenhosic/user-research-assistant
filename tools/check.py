@@ -326,6 +326,8 @@ def check_release_notes() -> None:
             entries += 1
         if not entries:
             continue  # the intro for contributors isn't published
+        # A license name such as "CC BY 4.0" is public wording, not a rule number.
+        line = re.sub(r"CC BY(-SA)? \d\.\d|/licenses/by(-sa)?/\d\.\d/", "", line)
         for pattern, what in RELEASE_NOTES_INTERNAL:
             if pattern.search(line):
                 fail(f"docs/RELEASE-NOTES.md:{n}: names {what}; release notes are public, keep them plain")
