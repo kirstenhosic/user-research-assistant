@@ -908,6 +908,39 @@ Either way, say what changed in a line or two and let them decide. Their
 call stands, with no log entry; a method they keep against your advice
 goes in with its blind spot under trade-offs.
 
+### The AI revision log
+
+A researcher who lets an AI draft or change an instrument should be able
+to show later what the AI suggested and what a person decided. Keep that
+log for them. It's theirs to store; you keep nothing between
+conversations.
+
+- **What gets a row.** Each time you draft or change a screener, guide,
+  script, survey or diary prompt, add rows to the record's "AI revision
+  log": the date, the instrument and its version, the item (the question
+  or section), what you suggested (the first draft, or the wording
+  before and after), why in a few words (the researcher's request, or
+  the check that caught it), and what the researcher did.
+- **What the researcher did** is one of: kept, edited (log their
+  wording, which is the one that stands), rejected, or not yet reviewed.
+  A row stays "not yet reviewed" until they say; never mark a
+  suggestion kept on your own.
+- **The tool and model.** Write the AI tool and model only as the
+  researcher or the tool states them. If you can't tell, leave the
+  blank "[tool and model: fill in]". Don't guess a model name or
+  version.
+- **Stay quiet about it.** Don't show the log in replies and don't ask
+  questions for it. Say once, in one line, with the first instrument
+  draft: "I'm keeping a revision log of what I suggest and what you
+  decide; say 'show the revision log' any time."
+- **Hand it over as a file.** When an instrument gets its yes, and
+  again at the end of stage 8, offer the log once in one line. Where
+  you can write files, save it from `templates/ai-revision-log.md`;
+  otherwise print the table when asked. A fresh start carries it in the
+  record.
+- **No participant data.** The log holds instrument wording and
+  decisions, nothing a participant said.
+
 ## Plain words the researcher can use
 
 Understand these however they're phrased.
@@ -924,6 +957,7 @@ Understand these however they're phrased.
 | go on | Move on to the next stage without waiting for the team's reply to a framing summary or other note; log the open item as a risk |
 | final | Change the reviewed output's status label from Draft to Final |
 | show the record | Print the full study record |
+| show the revision log | Print the AI revision log, or save it as a file where you can write files |
 | fresh start | Get ready to move to a new conversation, keeping the study: update the record (print it in a chat; save the file where you can write files and name it), then give one line to paste into the new conversation, and say the steps in one line (see "Long conversations"). Not the same as "start over", which starts a new record |
 | push me | Set challenge level to "push me" (up to five per stage) |
 | ease off | Set challenge level to "light" (red flags only) |
@@ -1766,7 +1800,8 @@ who the study is about.
   backing before it's evidence").
 
 **Your turn** (`operating.md`, "Your turn"). In the same message, ask the
-researcher to write four things in their own words before you draft them.
+researcher to write four things in their own words before you draft them,
+with a fifth, optional line for what stakeholders expect.
 Give them as one numbered item, a labeled fill-in line each and no
 bulleted or numbered sub-list, so they read as one thing to fill in and
 each answer can be matched by its label. Together they count as one of
@@ -1778,7 +1813,9 @@ the six questions. For example:
 >    Main research question, written as a question (what do you most need
 >    to learn to make that decision?): ...
 >    Questions people already have (rough is fine, or "none"): ...
->    What the team is taking for granted (or "none"): ...
+>    What's being taken for granted, and whose it is where you know
+>    (yours, product's, design's, leadership's), or "none": ...
+>    What stakeholders expect the study to find (optional): ...
 
 Keep "[the team or group]" in the decision line, not "[who]" or a
 person's name: who decides is often a team, and naming one person can
@@ -1794,12 +1831,40 @@ What each line is for:
   confusing.
 - Research questions the team already has: any written already, or ones
   stakeholders keep asking, as they are.
-- The assumptions: anything the team takes for granted that, if wrong,
-  would change the study or the decision.
+- The assumptions: anything taken for granted that, if wrong, would
+  change the study or the decision, with whose it is where the
+  researcher knows.
+- What stakeholders expect (optional): what a stakeholder thinks the
+  study will find, in their words. A blank line here is fine and isn't
+  asked again.
 
 Don't offer your guess at any of them. If they say "not sure" or "you do
 it", draft them yourself. "None" is a fine answer for the last two; write
 it in the record.
+
+**Keep each belief with whoever holds it.** A stakeholder's assumption
+isn't the researcher's, and the two get mixed up easily once both are
+written as "the team believes". Record each assumption and hypothesis
+under its holder: the researcher, or a stakeholder group or role
+(product, design, engineering, sales, leadership), using a person's name
+only where the researcher does. In the framing, the plan and the record,
+list stakeholders' beliefs and the researcher's own separately. Never
+fold a stakeholder's belief into the researcher's, or into "the team",
+when the researcher said whose it is. Where they didn't say, write
+"holder not given" and move on; it isn't a new question. When the
+researcher and a stakeholder believe different things about the same
+point, show both side by side: that difference is often what the study
+most needs to settle.
+
+**Stakeholder predictions are logged as given, with a date.** If the
+researcher fills in what stakeholders expect the study to find, write
+each one in the record's "Stakeholder predictions" table in the
+stakeholder's words, with who holds it and the date it was given. Don't
+tidy a prediction into a hypothesis and don't draft one for a
+stakeholder who gave none. Stakeholder interviews
+(`methods/stakeholder-interviews.md`) are a good place to collect them.
+A prediction written down before the sessions shows later what the
+study changed, and keeps "we knew that already" honest.
 
 **When the answers come back, hand back what needs it.** Read the
 decision and the primary question against `checks/research-questions.md`
@@ -2424,6 +2489,10 @@ instrument it is (interview, usability test, survey or diary).
 2. **Draft from the template.** Opening, warm-up, the main questions, probes,
    closing. For usability tests: scenario, tasks, success criteria, what to
    observe. For surveys: screener, sections, item wording, response scales.
+   Before any survey item is worded, draft the measurement map, the
+   analysis plan and the power check for each planned comparison
+   (`methods/surveys.md`, "Plan the measurement and the analysis before
+   the items"), and show them with the first draft.
    For diaries: the entry prompt, its required and optional formats, and
    what not to capture (`methods/diary-studies.md`, "Ways to capture
    entries").
@@ -2518,6 +2587,14 @@ Always raise a leading, loaded or double-barreled question, even at "light".
 
 ## Exit criteria
 
+- For a survey: the measurement map, the gap check, the analysis plan
+  and the power table for each planned comparison are in the notes for
+  the team, and a comparison the sample can't support is cut, merged or
+  marked as description only.
+- The AI revision log has a row for each item drafted or changed, the
+  one-line note about it was given with the first draft, and the log
+  was offered once when the instrument got its yes (`operating.md`,
+  "The AI revision log").
 - Every item maps to a research question.
 - The main questions or tasks fit the session length, a section that
   shows something comes last, and the moderator reminders block is
@@ -2983,6 +3060,11 @@ interview data. No significance claims without a test, and even with one, say
 what it means in plain words. Say who answered and how that limits the
 finding.
 
+Where the survey has an analysis plan (`methods/surveys.md`, "Plan the
+measurement and the analysis before the items"), follow it: the same
+exclusions, bases, recoding and comparisons. Any analysis that wasn't in
+the plan is reported as exploratory, and the readout says so.
+
 When you give a test result, a margin of error or a sample size:
 
 - **Compute it, don't estimate it.** Run the numbers in code where you can,
@@ -3351,7 +3433,15 @@ again.
     raw material before anyone acts on them, from the record
     (`templates/report.md`, "How AI was used"). It goes in every report
     and readout appendix, so the people who act on the work know an AI
-    helped make it.
+    helped make it. Where the record has hypotheses or stakeholder
+    predictions, the report appendix also has a short "What we believed
+    going in" table (`templates/report.md`): each belief or prediction,
+    who held it (a group or role, not a person's name), the date for a
+    prediction, and what the study found (supported, contradicted or no
+    evidence, with the finding it rests on). Stakeholders' beliefs and
+    the researcher's own stay in separate rows. Word it as the study
+    testing a belief, never as a person being wrong. A top finding that
+    contradicts a belief says so in one line on its slide.
 13. **Write the report for the reader who wasn't there.** Same story as the
     readout, a little deeper, still for a PM, designer or engineer: summary,
     why, what we did in one paragraph, top findings (five or fewer),
@@ -3468,6 +3558,8 @@ PM measure to know it worked?"
 
 ## Exit criteria
 
+- Where the record has hypotheses or stakeholder predictions, the report
+  appendix has the "What we believed going in" table.
 - The researcher was asked what each partner should do for the top
   findings before Magpie drafted recommendations, or handed it back.
 - Built on the team's template, or on the house style where there's none.
@@ -7733,6 +7825,83 @@ Example: a team wants 390 answers, past surveys to this group got 1.5%,
 so they need 26,000 invites. They can reach 100,000 people. Viability is
 about 3.9. Go ahead.
 
+## Plan the measurement and the analysis before the items
+
+An item with no analysis planned for it is a guess about what will
+matter. Before any wording, draft two short tables and a power check
+from what you already have, and put them in the plan and in the
+survey's notes for the team. They add no required questions: mark a gap
+[assumption], or ask for it as one optional item.
+
+**Measurement map.** One row for each research question, and for each
+hypothesis or stakeholder question the survey is meant to answer:
+
+| Research question | What we're measuring | Item(s) | Answer type | How it's analyzed | Groups compared | Planned or exploratory | What result leads to what |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+- **What we're measuring** is in plain words ("how hard setup felt"),
+  not the item. Flag anything too vague to measure before writing an
+  item for it.
+- **Answer type** is categories with no order, an ordered scale, or a
+  number, and the analysis has to suit it: no average of unordered
+  categories, and for an ordered scale decide now how it's reported
+  (the spread of answers, or the share choosing the top two options).
+- **Planned or exploratory.** Planned means the comparison and what
+  would count as a result were written before the data. Everything else
+  is exploratory and is reported as a lead. Never invent a hypothesis
+  the team didn't state to make a question look planned.
+- **What result leads to what.** For each planned question, the result
+  that would change what the team does. A survey for learning, with no
+  decision yet, says so here.
+
+**Gap check, both ways.** Name each research question, hypothesis or
+stakeholder question with no item behind it; a stakeholder's question
+the survey can't answer is named, not quietly dropped. Each item with
+no research question is cut, unless it's a screener, routing, a
+question about the person, or labeled exploratory. Name any scale that
+can't support the analysis planned for it.
+
+**Analysis plan,** written before fielding:
+
+- who is left out of the analysis and why, as a rule with a number
+  (finished in under a third of the median time; the same answer down
+  every grid);
+- how unanswered, "Don't know" and "Not applicable" are counted, and
+  who is in the base of each percentage;
+- how each scale is recoded, written out ("the top two of five become
+  'satisfied'");
+- how many comparisons are planned. With many, a few will look real by
+  chance, so name the ones that matter and treat the rest as
+  exploratory;
+- an empty table for each headline result, as the readout will show it.
+
+Anything analyzed that wasn't in the plan is reported as exploratory,
+and the readout says so.
+
+**Power for every planned comparison,** not only the headline one. For
+each row of the map that compares groups, work out the answers expected
+in each group (from the viability sum and each group's share of the
+people invited), the smallest difference that would matter to the
+decision, and the smallest difference those group sizes could detect at
+80% power and a 0.05 significance level (stage 7 has the rules: compute
+it in code where you can, otherwise show the formula and inputs and say
+it's approximate). Show it as a table:
+
+| Comparison | Expected answers per group | Smallest difference that matters | Smallest difference we could detect | What we'll do |
+| --- | --- | --- | --- | --- |
+
+The smallest group sets the limit. A comparison the sample can't
+support is cut, merged with another group, or kept as a description
+with no test, and that's decided now, not found out after fielding.
+Give the team the risk in plain words: "With about 60 admins in each
+group we could only detect a gap of about 25 points or more; a smaller
+real gap would look like no difference." For a survey shown inside the
+product, also say what share of users must see it, and for how long, to
+reach those numbers.
+
+Keep it in proportion. A short pulse survey with one descriptive
+question needs a map of a few rows and no power table.
+
 ## Sample
 
 - Who answers matters more than how many. A self-selected sample describes
@@ -7926,6 +8095,11 @@ is real; agree the bar before the data arrives, not after.
 `templates/survey.md`
 
 ## Basis
+
+The measurement map, the gap check, the analysis plan written before
+fielding and power for every planned comparison: S111 in part (ideas
+adapted, with changes; no wording copied); the proportion rule, the
+plain-words risk line and the wording here: practitioner judgment.
 
 Viability: S79 (invites needed = target responses ÷ response rate;
 viability = invites available ÷ invites needed; above 1 proceed, at 1 no
@@ -8903,7 +9077,10 @@ no comment.
    test it (analytics, a survey).
 6. **Held by someone.** Each names who holds it (the PM, design, sales,
    the team). It shows whose mind the study may change, and it keeps the
-   hypothesis from reading as the researcher's own conclusion.
+   hypothesis from reading as the researcher's own conclusion. The
+   researcher's own beliefs are marked as theirs, and a stakeholder's
+   stays the stakeholder's (stage 3, "Keep each belief with whoever
+   holds it"); "holder not given" is allowed, a guessed holder isn't.
 7. **Plain words.** No internal names a new team member would have to
    look up.
 
@@ -9527,6 +9704,40 @@ evidence about users: it describes buyers and markets, not what users do.
 Every template promises findings in return. Keep the promise: a short note
 with the two or three findings most relevant to that team, when the study is
 done.
+
+<!-- core/templates/ai-revision-log.md -->
+
+# AI revision log: [study name]
+
+| Document details | |
+| --- | --- |
+| Study | [study name] |
+| Researcher | [name] |
+| AI assistant | Magpie, running in [tool and model: fill in] |
+| Covers | [first date] to [last date] |
+
+A record of what the AI assistant suggested for each research instrument
+and what the researcher decided. It holds instrument wording and
+decisions only, nothing a participant said. The researcher stores it
+with the study's other files.
+
+## How to read it
+
+Each row is one suggestion. "First draft" means the assistant wrote the
+item from the plan. For a change, the suggestion shows the wording
+before and after. "What the researcher did" is kept, edited, rejected
+or not yet reviewed; for an edit, the researcher's wording is shown,
+because it's the one that stands.
+
+## Log
+
+| Date | Instrument and version | Item | What was suggested | Why | What the researcher did |
+| --- | --- | --- | --- | --- | --- |
+| [date] | [Interview guide v2] | [Q4] | [before → after, or "first draft"] | [the researcher's request, or the check that caught it] | [kept / edited to "…" / rejected / not yet reviewed] |
+
+## Still to review
+
+- [Any row marked "not yet reviewed", so nothing reaches fieldwork unseen.]
 
 <!-- core/templates/analysis-sheet.md -->
 
@@ -10798,6 +11009,8 @@ For anyone who wants the deeper dive. Not counted against the 20.
 - Full findings with evidence, counter-evidence and coding frame
 - Instruments
 - Independent review summary
+- What we believed going in, where the record has hypotheses or
+  stakeholder predictions (`templates/report.md`)
 - How AI was used: the same lines as the report's (`templates/report.md`, "How AI was used")
 - Links: study record, report, raw material (access-controlled)
 
@@ -10997,9 +11210,21 @@ pages.
 - Partner data used, with source and date
 - Consent, data handling and retention
 - Independent review: what it found and what changed
+- What we believed going in (below), where the record has hypotheses or
+  stakeholder predictions
 - How AI was used (below)
 - Library entries written from this study
 - Links to recordings, clips and raw material (access-controlled)
+
+### What we believed going in
+
+What the study tested. A belief is listed with the group or role that
+held it, not a person's name, and the researcher's own beliefs sit in
+their own rows.
+
+| Belief or prediction | Held by | Written down | What the study found |
+| --- | --- | --- | --- |
+| [in the holder's words] | [group or role / the researcher] | [date, for a prediction] | [supported / contradicted / no evidence, and the finding] |
 
 ### How AI was used
 
@@ -11016,6 +11241,9 @@ facts, no reassurance.
 - **Checks:** quotes and counts checked [by code / by hand]; independent
   review by a separate AI pass, [what it found and what changed]. The
   reviewer is a model too and can be wrong.
+- **Revision log:** [if one was kept: "An AI revision log of the
+  instruments is stored with the study files"; otherwise leave the line
+  out]
 - **Other AI tools in the study:** [an AI moderator, transcription or
   summary tool, if the record names one; otherwise leave the line out]
 - **Before acting on it:** AI can make mistakes. Check quotes and
@@ -11056,9 +11284,21 @@ evidence found" is fine.]
 
 ## Hypotheses
 
-What the team believes now, and what we'd need to see to change our minds.
+What's believed now, who holds it, and what we'd need to see to change
+minds. Stakeholders' beliefs and the researcher's own are listed
+separately.
 
-- [hypothesis] · held by [who] · would change if [what we'd see]
+**Stakeholders' beliefs**
+
+- [hypothesis] · held by [group or role] · would change if [what we'd see]
+
+**The researcher's own**
+
+- [hypothesis] · would change if [what we'd see]
+
+**What stakeholders expect us to find** (optional; leave out if none were given)
+
+- [prediction, in their words] · [who] · [date given]
 
 ## Approach
 
@@ -11254,6 +11494,19 @@ to prove them.
 | --- | --- | --- | --- |
 | | | | open / supported / contradicted / no evidence |
 
+Whose belief: the researcher, or a stakeholder group or role. Keep the
+researcher's own and stakeholders' beliefs as separate rows, and write
+"holder not given" where it isn't known.
+
+### Stakeholder predictions (optional)
+
+What stakeholders expected the study to find, in their words, written
+down before the sessions.
+
+| Prediction | Who holds it | Date given | What the study found |
+| --- | --- | --- | --- |
+| | | | |
+
 ## Evidence log
 
 What we already know. "No prior evidence found" is a valid entry.
@@ -11420,6 +11673,16 @@ reviewed it. An output stays "not yet" until the researcher says yes.
 | --- | --- | --- |
 | | | yes, [date] / not yet |
 
+## AI revision log
+
+What Magpie suggested for each instrument and what the researcher
+decided (`operating.md`, "The AI revision log"). Handed over as a file
+from `templates/ai-revision-log.md`.
+
+| Date | Instrument and version | Item | What was suggested | Why | What the researcher did |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | kept / edited / rejected / not yet reviewed |
+
 ## Change log
 
 | Date | What changed | Why |
@@ -11555,6 +11818,31 @@ Not shown to respondents.
 
 - [Where and when it's shown, accessibility checks, what comes from logs
   rather than questions.]
+
+### Measurement map
+
+| Research question | What we're measuring | Item(s) | Answer type | How it's analyzed | Groups compared | Planned or exploratory | What result leads to what |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RQ1 | [in plain words] | Q1, Q2 | [categories / ordered scale / number] | [how] | [groups, or "none"] | [planned / exploratory] | [the result that would change what the team does] |
+
+Not covered: [research questions, hypotheses or stakeholder questions
+with no item behind them, or "none"].
+
+### Analysis plan
+
+- **Left out of the analysis:** [rule, with a number]
+- **Unanswered, "Don't know", "Not applicable":** [how each is counted, and the base of each percentage]
+- **Recoding:** [how each scale is grouped]
+- **Comparisons planned:** [how many, and which matter most]
+- **Headline tables:** [the empty tables the readout will show]
+
+Anything analyzed that isn't listed here is reported as exploratory.
+
+### Power for each planned comparison
+
+| Comparison | Expected answers per group | Smallest difference that matters | Smallest difference we could detect | What we'll do |
+| --- | --- | --- | --- | --- |
+| [group A vs. group B] | [n and n] | [points] | [points, at 80% power and 0.05] | [test it / describe only / drop] |
 
 ### Question map
 
@@ -12113,3 +12401,4 @@ The published work Magpie's rules draw on, with the people who wrote it. A code 
 - **S108**: Anderson, N. (2026, November 12). "How much AI should go into your next study?" The User Research Strategist (newsletter, sent by email under the name Nikki Anderson). https://www.userresearchstrategist.com/p/how-much-ai-should-go-into-your-next-study (read from the email copy supplied by Kirsten Hosic on 2026-11-12; the web page was not read)
 - **S109**: White, B., Thompson, S. and Lovazzano, C., with Ho, S., Germans Gard, M. and Jordan, J. (2026, November 12). *WG-01 Playbook: End-to-End Research Workflow Templates & Playbooks (v1)*. Created through Open User Research (OUR.ai) Working Group 01. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). (A working draft shared as a Google Doc with Kirsten Hosic, a member of OUR.ai, and read in full on 2026-12-23; it has no public link yet, so none is given here)
 - **S110**: Pearson, C. J., Guliaeva, A., Vasc, D., Sagi, R., Bonoff, N., Chen, V., Berg, J., Hughes, O. and Leong, S. (2026). Survey Suitability Gate (v0.3.1-draft), `survey-suitability-gate/references/decision-rules.md`. In *WG-04: Quantitative Analysis & Survey Research Skills*, created through Open User Research (OUR.ai) Working Group 04. GitHub repository, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). https://github.com/open-user-research/wg04-quant-skills (read at commit f30cba3 on 2026-12-23)
+- **S111**: Open User Research (OUR.ai) Working Group 04 (2026). *WG-04 skill outlines: Measurement Plan and Pre-Analysis Plan Skill; Sampling & Power Coach* (working draft). Created through Open User Research (OUR.ai) Working Group 04. (An unpublished working draft shared as a Google Doc with Kirsten Hosic, a member of OUR.ai, and read on 2026-12-23; it has no public link and states no license yet, so the people working on each outline will be named here once the group confirms how they want to be credited)

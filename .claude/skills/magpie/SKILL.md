@@ -80,6 +80,7 @@ team"). Run them with Python when you can and say so when you can't.
 - `review-independent-review.md`: A fresh pass over the findings, or the report and readout deck, by a reviewer that sees only the source material and the output, not the conversation that produced them.
 - `review-question-review.md`: A fresh pass over the questions Magpie wrote for participants, by a reviewer that sees only the research questions and the draft, not the conversation that produced them.
 - `partners-request-templates.md`: Short messages the researcher can send to another team to ask for data or context.
+- `templates-ai-revision-log.md`: The aI revision log template.
 - `templates-analysis-sheet.md`: An Excel workbook Magpie offers at stage 7, laid out like the note-taking sheet so the researcher can put the two side by side.
 - `templates-card-sort-and-tree-test.md`: The card sort, tree test or first-click test template.
 - `templates-competitive-analysis.md`: The competitive analysis template.

@@ -42,6 +42,20 @@ ideas Magpie uses.
   said you'll check, invites a counter once per stage, keeps its opening
   line short, and asks only for your review when you say it's your last
   message. The steps where you do the thinking are unchanged.
+- Stakeholders' assumptions now stay separate from your own. You can say
+  whose each assumption is, and add what stakeholders expect the study
+  to find. Magpie keeps them apart in the plan, and the report shows
+  what each group believed going in and what the study found. The dated
+  predictions idea comes from the WG-01 playbook credited above.
+- Magpie keeps a revision log of what it suggested for your guide,
+  survey or screener and what you decided: kept, edited or rejected.
+  Say "show the revision log" to get it, and store it with your study
+  files if you'd like. This idea also comes from the WG-01 playbook.
+- Surveys get a measurement and analysis plan before any question is
+  written: what each question measures, how it will be analyzed, and
+  whether each group you plan to compare is big enough to show a
+  difference. These ideas are adapted from working drafts by Open User
+  Research (OUR.ai) Working Group 04.
 
 ## 2026-11-20
 

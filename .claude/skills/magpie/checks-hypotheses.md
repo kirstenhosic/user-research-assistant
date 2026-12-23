@@ -35,7 +35,10 @@ no comment.
    test it (analytics, a survey).
 6. **Held by someone.** Each names who holds it (the PM, design, sales,
    the team). It shows whose mind the study may change, and it keeps the
-   hypothesis from reading as the researcher's own conclusion.
+   hypothesis from reading as the researcher's own conclusion. The
+   researcher's own beliefs are marked as theirs, and a stakeholder's
+   stays the stakeholder's (stage 3, "Keep each belief with whoever
+   holds it"); "holder not given" is allowed, a guessed holder isn't.
 7. **Plain words.** No internal names a new team member would have to
    look up.
 

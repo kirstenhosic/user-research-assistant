@@ -31,9 +31,21 @@ evidence found" is fine.]
 
 ## Hypotheses
 
-What the team believes now, and what we'd need to see to change our minds.
+What's believed now, who holds it, and what we'd need to see to change
+minds. Stakeholders' beliefs and the researcher's own are listed
+separately.
 
-- [hypothesis] · held by [who] · would change if [what we'd see]
+**Stakeholders' beliefs**
+
+- [hypothesis] · held by [group or role] · would change if [what we'd see]
+
+**The researcher's own**
+
+- [hypothesis] · would change if [what we'd see]
+
+**What stakeholders expect us to find** (optional; leave out if none were given)
+
+- [prediction, in their words] · [who] · [date given]
 
 ## Approach
 
