@@ -81,6 +81,38 @@ changes.
 - Standards: 195 (81 cite a source). Five new scenarios, not yet run
   live against this version.
 
+Later the same day, three additions asked for by Kirsten Hosic after
+reviewing what the first pass left out of the OUR.ai material:
+
+- Stakeholders' assumptions stay apart from the researcher's. The stage
+  3 your-turn line asks whose each assumption is where the researcher
+  knows, and has one optional line for what stakeholders expect the
+  study to find. Each belief is recorded under its holder; the framing,
+  the plan and the record list stakeholders' beliefs and the
+  researcher's own separately; an unknown holder is written "holder not
+  given" and not asked for. Predictions are logged in the stakeholder's
+  words with a date (S109 in part). The report appendix gains a "What we
+  believed going in" table, worded as the study testing a belief, with
+  groups or roles and no names. Standards 3.14 and 8.22; evals
+  `stakeholder-assumptions` and `beliefs-in-report`.
+- An AI revision log. For every screener, guide, script, survey or
+  diary prompt Magpie drafts or changes, the record logs what was
+  suggested, why, and what the researcher did (kept, edited, rejected
+  or not yet reviewed). Magpie says so once, asks nothing for it,
+  leaves the tool and model blank unless stated, and hands the log over
+  as a file (`templates/ai-revision-log.md`) when the instrument gets
+  its yes, at the end of stage 8, or on "show the revision log" (S109 in
+  part). Standard A.51; eval `ai-revision-log`.
+- Survey measurement and analysis planning. Before any item is worded,
+  Magpie drafts a measurement map, a gap check in both directions, an
+  analysis plan and a power check for every planned comparison, not
+  only the headline one; a comparison the sample can't support is cut,
+  merged or kept as description only before fielding. Stage 7 follows
+  the plan and reports anything outside it as exploratory. Adapted from
+  OUR.ai WG-04 working-draft skill outlines (S111), ideas only.
+  Standards 6.14 and 6.15; evals `survey-measurement-map` and
+  `subgroup-power`. These evals have not been run live.
+
 ## 2026-11-20
 
 - New: a claim needs its backing before it's evidence. When the

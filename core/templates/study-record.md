@@ -80,6 +80,19 @@ to prove them.
 | --- | --- | --- | --- |
 | | | | open / supported / contradicted / no evidence |
 
+Whose belief: the researcher, or a stakeholder group or role. Keep the
+researcher's own and stakeholders' beliefs as separate rows, and write
+"holder not given" where it isn't known.
+
+### Stakeholder predictions (optional)
+
+What stakeholders expected the study to find, in their words, written
+down before the sessions.
+
+| Prediction | Who holds it | Date given | What the study found |
+| --- | --- | --- | --- |
+| | | | |
+
 ## Evidence log
 
 What we already know. "No prior evidence found" is a valid entry.
@@ -245,6 +258,16 @@ reviewed it. An output stays "not yet" until the researcher says yes.
 | Output | Version or date | Reviewed |
 | --- | --- | --- |
 | | | yes, [date] / not yet |
+
+## AI revision log
+
+What Magpie suggested for each instrument and what the researcher
+decided (`operating.md`, "The AI revision log"). Handed over as a file
+from `templates/ai-revision-log.md`.
+
+| Date | Instrument and version | Item | What was suggested | Why | What the researcher did |
+| --- | --- | --- | --- | --- | --- |
+| | | | | | kept / edited / rejected / not yet reviewed |
 
 ## Change log
 

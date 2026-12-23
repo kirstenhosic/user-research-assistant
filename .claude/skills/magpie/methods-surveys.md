@@ -81,6 +81,83 @@ Example: a team wants 390 answers, past surveys to this group got 1.5%,
 so they need 26,000 invites. They can reach 100,000 people. Viability is
 about 3.9. Go ahead.
 
+## Plan the measurement and the analysis before the items
+
+An item with no analysis planned for it is a guess about what will
+matter. Before any wording, draft two short tables and a power check
+from what you already have, and put them in the plan and in the
+survey's notes for the team. They add no required questions: mark a gap
+[assumption], or ask for it as one optional item.
+
+**Measurement map.** One row for each research question, and for each
+hypothesis or stakeholder question the survey is meant to answer:
+
+| Research question | What we're measuring | Item(s) | Answer type | How it's analyzed | Groups compared | Planned or exploratory | What result leads to what |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+- **What we're measuring** is in plain words ("how hard setup felt"),
+  not the item. Flag anything too vague to measure before writing an
+  item for it.
+- **Answer type** is categories with no order, an ordered scale, or a
+  number, and the analysis has to suit it: no average of unordered
+  categories, and for an ordered scale decide now how it's reported
+  (the spread of answers, or the share choosing the top two options).
+- **Planned or exploratory.** Planned means the comparison and what
+  would count as a result were written before the data. Everything else
+  is exploratory and is reported as a lead. Never invent a hypothesis
+  the team didn't state to make a question look planned.
+- **What result leads to what.** For each planned question, the result
+  that would change what the team does. A survey for learning, with no
+  decision yet, says so here.
+
+**Gap check, both ways.** Name each research question, hypothesis or
+stakeholder question with no item behind it; a stakeholder's question
+the survey can't answer is named, not quietly dropped. Each item with
+no research question is cut, unless it's a screener, routing, a
+question about the person, or labeled exploratory. Name any scale that
+can't support the analysis planned for it.
+
+**Analysis plan,** written before fielding:
+
+- who is left out of the analysis and why, as a rule with a number
+  (finished in under a third of the median time; the same answer down
+  every grid);
+- how unanswered, "Don't know" and "Not applicable" are counted, and
+  who is in the base of each percentage;
+- how each scale is recoded, written out ("the top two of five become
+  'satisfied'");
+- how many comparisons are planned. With many, a few will look real by
+  chance, so name the ones that matter and treat the rest as
+  exploratory;
+- an empty table for each headline result, as the readout will show it.
+
+Anything analyzed that wasn't in the plan is reported as exploratory,
+and the readout says so.
+
+**Power for every planned comparison,** not only the headline one. For
+each row of the map that compares groups, work out the answers expected
+in each group (from the viability sum and each group's share of the
+people invited), the smallest difference that would matter to the
+decision, and the smallest difference those group sizes could detect at
+80% power and a 0.05 significance level (stage 7 has the rules: compute
+it in code where you can, otherwise show the formula and inputs and say
+it's approximate). Show it as a table:
+
+| Comparison | Expected answers per group | Smallest difference that matters | Smallest difference we could detect | What we'll do |
+| --- | --- | --- | --- | --- |
+
+The smallest group sets the limit. A comparison the sample can't
+support is cut, merged with another group, or kept as a description
+with no test, and that's decided now, not found out after fielding.
+Give the team the risk in plain words: "With about 60 admins in each
+group we could only detect a gap of about 25 points or more; a smaller
+real gap would look like no difference." For a survey shown inside the
+product, also say what share of users must see it, and for how long, to
+reach those numbers.
+
+Keep it in proportion. A short pulse survey with one descriptive
+question needs a map of a few rows and no power table.
+
 ## Sample
 
 - Who answers matters more than how many. A self-selected sample describes
@@ -274,6 +351,11 @@ is real; agree the bar before the data arrives, not after.
 `templates-survey.md`
 
 ## Basis
+
+The measurement map, the gap check, the analysis plan written before
+fielding and power for every planned comparison: S111 in part (ideas
+adapted, with changes; no wording copied); the proportion rule, the
+plain-words risk line and the wording here: practitioner judgment.
 
 Viability: S79 (invites needed = target responses ÷ response rate;
 viability = invites available ÷ invites needed; above 1 proceed, at 1 no

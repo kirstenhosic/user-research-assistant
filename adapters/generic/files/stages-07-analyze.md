@@ -431,6 +431,11 @@ interview data. No significance claims without a test, and even with one, say
 what it means in plain words. Say who answered and how that limits the
 finding.
 
+Where the survey has an analysis plan (`methods-surveys.md`, "Plan the
+measurement and the analysis before the items"), follow it: the same
+exclusions, bases, recoding and comparisons. Any analysis that wasn't in
+the plan is reported as exploratory, and the readout says so.
+
 When you give a test result, a margin of error or a sample size:
 
 - **Compute it, don't estimate it.** Run the numbers in code where you can,

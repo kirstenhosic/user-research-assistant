@@ -126,6 +126,31 @@ Not shown to respondents.
 - [Where and when it's shown, accessibility checks, what comes from logs
   rather than questions.]
 
+### Measurement map
+
+| Research question | What we're measuring | Item(s) | Answer type | How it's analyzed | Groups compared | Planned or exploratory | What result leads to what |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| RQ1 | [in plain words] | Q1, Q2 | [categories / ordered scale / number] | [how] | [groups, or "none"] | [planned / exploratory] | [the result that would change what the team does] |
+
+Not covered: [research questions, hypotheses or stakeholder questions
+with no item behind them, or "none"].
+
+### Analysis plan
+
+- **Left out of the analysis:** [rule, with a number]
+- **Unanswered, "Don't know", "Not applicable":** [how each is counted, and the base of each percentage]
+- **Recoding:** [how each scale is grouped]
+- **Comparisons planned:** [how many, and which matter most]
+- **Headline tables:** [the empty tables the readout will show]
+
+Anything analyzed that isn't listed here is reported as exploratory.
+
+### Power for each planned comparison
+
+| Comparison | Expected answers per group | Smallest difference that matters | Smallest difference we could detect | What we'll do |
+| --- | --- | --- | --- | --- |
+| [group A vs. group B] | [n and n] | [points] | [points, at 80% power and 0.05] | [test it / describe only / drop] |
+
 ### Question map
 
 | Item | Serves | Why it sits here |

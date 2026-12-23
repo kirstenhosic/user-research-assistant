@@ -144,7 +144,15 @@ again.
     raw material before anyone acts on them, from the record
     (`templates/report.md`, "How AI was used"). It goes in every report
     and readout appendix, so the people who act on the work know an AI
-    helped make it.
+    helped make it. Where the record has hypotheses or stakeholder
+    predictions, the report appendix also has a short "What we believed
+    going in" table (`templates/report.md`): each belief or prediction,
+    who held it (a group or role, not a person's name), the date for a
+    prediction, and what the study found (supported, contradicted or no
+    evidence, with the finding it rests on). Stakeholders' beliefs and
+    the researcher's own stay in separate rows. Word it as the study
+    testing a belief, never as a person being wrong. A top finding that
+    contradicts a belief says so in one line on its slide.
 13. **Write the report for the reader who wasn't there.** Same story as the
     readout, a little deeper, still for a PM, designer or engineer: summary,
     why, what we did in one paragraph, top findings (five or fewer),
@@ -261,6 +269,8 @@ PM measure to know it worked?"
 
 ## Exit criteria
 
+- Where the record has hypotheses or stakeholder predictions, the report
+  appendix has the "What we believed going in" table.
 - The researcher was asked what each partner should do for the top
   findings before Magpie drafted recommendations, or handed it back.
 - Built on the team's template, or on the house style where there's none.

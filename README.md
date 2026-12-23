@@ -669,6 +669,7 @@ five you'll use most are first.
 | standard | Goes back to up to three questions per stage |
 | just the work | Drops the personality for the session |
 | show the record | Shows the full study record |
+| show the revision log | Shows what Magpie suggested for your guide, survey or screener and what you decided, so you can store it with your study files |
 | make the sheet | Builds the analysis spreadsheet (Excel) |
 | review this | Brings in an independent checker for your guide, survey, findings or report |
 | impact check | Helps you look back at what your research changed and show it honestly |

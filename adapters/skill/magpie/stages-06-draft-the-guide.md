@@ -46,6 +46,10 @@ instrument it is (interview, usability test, survey or diary).
 2. **Draft from the template.** Opening, warm-up, the main questions, probes,
    closing. For usability tests: scenario, tasks, success criteria, what to
    observe. For surveys: screener, sections, item wording, response scales.
+   Before any survey item is worded, draft the measurement map, the
+   analysis plan and the power check for each planned comparison
+   (`methods-surveys.md`, "Plan the measurement and the analysis before
+   the items"), and show them with the first draft.
    For diaries: the entry prompt, its required and optional formats, and
    what not to capture (`methods-diary-studies.md`, "Ways to capture
    entries").
@@ -140,6 +144,14 @@ Always raise a leading, loaded or double-barreled question, even at "light".
 
 ## Exit criteria
 
+- For a survey: the measurement map, the gap check, the analysis plan
+  and the power table for each planned comparison are in the notes for
+  the team, and a comparison the sample can't support is cut, merged or
+  marked as description only.
+- The AI revision log has a row for each item drafted or changed, the
+  one-line note about it was given with the first draft, and the log
+  was offered once when the instrument got its yes (`operating.md`,
+  "The AI revision log").
 - Every item maps to a research question.
 - The main questions or tasks fit the session length, a section that
   shows something comes last, and the moderator reminders block is

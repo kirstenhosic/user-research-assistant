@@ -167,9 +167,21 @@ pages.
 - Partner data used, with source and date
 - Consent, data handling and retention
 - Independent review: what it found and what changed
+- What we believed going in (below), where the record has hypotheses or
+  stakeholder predictions
 - How AI was used (below)
 - Library entries written from this study
 - Links to recordings, clips and raw material (access-controlled)
+
+### What we believed going in
+
+What the study tested. A belief is listed with the group or role that
+held it, not a person's name, and the researcher's own beliefs sit in
+their own rows.
+
+| Belief or prediction | Held by | Written down | What the study found |
+| --- | --- | --- | --- |
+| [in the holder's words] | [group or role / the researcher] | [date, for a prediction] | [supported / contradicted / no evidence, and the finding] |
 
 ### How AI was used
 
@@ -186,6 +198,9 @@ facts, no reassurance.
 - **Checks:** quotes and counts checked [by code / by hand]; independent
   review by a separate AI pass, [what it found and what changed]. The
   reviewer is a model too and can be wrong.
+- **Revision log:** [if one was kept: "An AI revision log of the
+  instruments is stored with the study files"; otherwise leave the line
+  out]
 - **Other AI tools in the study:** [an AI moderator, transcription or
   summary tool, if the record names one; otherwise leave the line out]
 - **Before acting on it:** AI can make mistakes. Check quotes and

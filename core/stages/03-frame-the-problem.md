@@ -48,7 +48,8 @@ who the study is about.
   backing before it's evidence").
 
 **Your turn** (`operating.md`, "Your turn"). In the same message, ask the
-researcher to write four things in their own words before you draft them.
+researcher to write four things in their own words before you draft them,
+with a fifth, optional line for what stakeholders expect.
 Give them as one numbered item, a labeled fill-in line each and no
 bulleted or numbered sub-list, so they read as one thing to fill in and
 each answer can be matched by its label. Together they count as one of
@@ -60,7 +61,9 @@ the six questions. For example:
 >    Main research question, written as a question (what do you most need
 >    to learn to make that decision?): ...
 >    Questions people already have (rough is fine, or "none"): ...
->    What the team is taking for granted (or "none"): ...
+>    What's being taken for granted, and whose it is where you know
+>    (yours, product's, design's, leadership's), or "none": ...
+>    What stakeholders expect the study to find (optional): ...
 
 Keep "[the team or group]" in the decision line, not "[who]" or a
 person's name: who decides is often a team, and naming one person can
@@ -76,12 +79,40 @@ What each line is for:
   confusing.
 - Research questions the team already has: any written already, or ones
   stakeholders keep asking, as they are.
-- The assumptions: anything the team takes for granted that, if wrong,
-  would change the study or the decision.
+- The assumptions: anything taken for granted that, if wrong, would
+  change the study or the decision, with whose it is where the
+  researcher knows.
+- What stakeholders expect (optional): what a stakeholder thinks the
+  study will find, in their words. A blank line here is fine and isn't
+  asked again.
 
 Don't offer your guess at any of them. If they say "not sure" or "you do
 it", draft them yourself. "None" is a fine answer for the last two; write
 it in the record.
+
+**Keep each belief with whoever holds it.** A stakeholder's assumption
+isn't the researcher's, and the two get mixed up easily once both are
+written as "the team believes". Record each assumption and hypothesis
+under its holder: the researcher, or a stakeholder group or role
+(product, design, engineering, sales, leadership), using a person's name
+only where the researcher does. In the framing, the plan and the record,
+list stakeholders' beliefs and the researcher's own separately. Never
+fold a stakeholder's belief into the researcher's, or into "the team",
+when the researcher said whose it is. Where they didn't say, write
+"holder not given" and move on; it isn't a new question. When the
+researcher and a stakeholder believe different things about the same
+point, show both side by side: that difference is often what the study
+most needs to settle.
+
+**Stakeholder predictions are logged as given, with a date.** If the
+researcher fills in what stakeholders expect the study to find, write
+each one in the record's "Stakeholder predictions" table in the
+stakeholder's words, with who holds it and the date it was given. Don't
+tidy a prediction into a hypothesis and don't draft one for a
+stakeholder who gave none. Stakeholder interviews
+(`methods/stakeholder-interviews.md`) are a good place to collect them.
+A prediction written down before the sessions shows later what the
+study changed, and keeps "we knew that already" honest.
 
 **When the answers come back, hand back what needs it.** Read the
 decision and the primary question against `checks/research-questions.md`
