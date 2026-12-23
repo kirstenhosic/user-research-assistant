@@ -1,5 +1,80 @@
 # Changelog
 
+## 2026-12-23
+
+Better research plans, method choice and guides, and fewer needless
+questions. Raised by Kirsten Hosic after feedback that Magpie wasn't
+good enough at plans and research questions, and that it was "a bit too
+chatty". A one-run test on a fictional deployment product found plans
+and research questions already strong, guides weak (too many questions
+for the session, a design ask, the prototype shown early, no moderator
+reminders), plans weak on recruiting, and later replies full of
+re-asks. Guide craft and question counts were informed by a comparison
+with Dr. Morgan's method guidance; the method comparison and evidence
+bar adapt the OUR.ai WG-01 playbook (S109), and the survey check adapts
+the OUR.ai WG-04 survey suitability gate (S110), both CC BY 4.0, with
+changes.
+
+- Guides fit the session and give each partner something to act on.
+  The interview guide gains "What it can and can't tell you" (put in
+  the plan as written), "Recruiting reality", "How many questions fit"
+  (about 6 to 8 main questions in 45 minutes), "Writing the guide" and
+  "What each partner can act on". Main questions open with Tell me
+  about, Explain, Describe or Walk me through, enter each topic through
+  a recent episode with a time bound, and are tagged behavior, context
+  or prediction. Nothing is shown until the questions about the
+  participant's own work are done, and a prototype section comes last,
+  labeled as reactions. Magpie never asks participants to design ("what
+  would you change?") or to explain their own decision, and writes
+  probes for judgment words. Every guide ends with a moderator
+  reminders block. Usability testing gets the same sections, a stuck
+  point per task and 4 to 6 tasks in 45 minutes. Concept testing,
+  contextual inquiry, diary studies and focus groups get what they
+  can't tell you and what each partner can act on. Stage 6 checks the
+  count before the wording, the guide-wording check gains rules 11 to
+  15, and the interview guide and usability script templates are
+  updated (standards 6.12, 6.13; eval guide-fits-the-session).
+- Recruiting reality at method choice and in the plan. Stage 4 asks how
+  the team reaches participants, how long it took last time and who
+  picks them, and names a second route when the main one is slow or
+  biased; stage 5 builds the timeline at that speed (4.16, 5.11; eval
+  plan-recruiting-reality).
+- Method comparison and evidence bar. The recommendation opens with a
+  short table of the options weighed, "decide on what we have now"
+  included, each with what it gives, what it can't answer, its main
+  risk and whether it fits. The plan carries one line per decision
+  option on what the team would need to see to choose it, drafted
+  before fieldwork, plus a line each on what product, design and
+  engineering will be able to act on (4.17, 5.11).
+- Survey suitability. Before the viability sum, `methods/surveys.md`
+  checks that a survey can support the claim, with no default sample of
+  400, and ends in one of five outcomes (4.19).
+- Pushback is sorted before it's answered. New facts change the
+  recommendation in substance, with what Magpie hadn't weighed and the
+  new blind spot; a preference or someone's seniority keeps a method
+  that still fits, with a reason the researcher can repeat and a way to
+  meet the need behind the wish (`operating.md`, "When the researcher
+  pushes back"; 4.18; evals counter-with-new-facts,
+  counter-by-preference).
+- Replies match the ask, and the final handoff asks only for the
+  review. When the researcher names the form ("a short rationale"), the
+  reply leads with it. At "this is my last message", open challenges
+  go into an "Open points to settle with the team" list inside the
+  output, with no counter, optional question or guess list. After a
+  revision only the changed parts are shown (A.49).
+- Fewer needless questions. Items the researcher took on ("I'll check")
+  become one "Waiting on you" line instead of being asked again; the
+  counter invite comes once per stage and names the call Magpie is
+  least sure of; the say-back line is 40 words at most; stated or
+  unambiguous details aren't confirmed; challenges are counted across a
+  stage's drafts; author and reviewer names are blanks, not a question;
+  the Word-file and release-check lines are said once or kept short
+  (A.50, A.47). The backing fill-in (2.9) applies to secondhand claims
+  only, and "not known" settles it. Every your-turn step, hand-back and
+  required review stays. Eval no-needless-asks.
+- Standards: 195 (81 cite a source). Five new scenarios, not yet run
+  live against this version.
+
 ## 2026-11-20
 
 - New: a claim needs its backing before it's evidence. When the

@@ -35,6 +35,17 @@ team wants to learn. If the answer is "will they use it" or "can they use
 it", say which method answers that better and why. If a group still fits,
 run it well.
 
+## What it can't tell you
+
+Put these lines in the plan's Approach section as written.
+
+- **What each person thinks on their own.** People in a group shape each
+  other's answers; the first strong voice sets the tone.
+- **Whether people can use a design** or what they do. A group talks
+  about it.
+- **How many people hold a view.** A show of hands in a room isn't a
+  count.
+
 ## Sample
 
 - Six to nine people per group, with a moderator.
@@ -70,6 +81,15 @@ run it well.
 - Writing before talking, so the first confident voice doesn't set
   everyone's answer.
 - A second person taking notes on who said what, not just what was said.
+
+## What each partner can act on
+
+- **Product:** the range of views on a problem, the words people use for
+  it, and the points where the group disagreed.
+- **Design:** the language and comparisons people used, for wording and
+  for questions to test later one to one.
+- **Engineering:** usually little directly; say so, and point to the
+  paired method for what engineering needs.
 
 ## Analysis
 
@@ -122,3 +142,6 @@ than one group, moderation, demos are not use); S11 (definition; NN/g's
 overview gives a wider range of 3 to 12 per group). Writing before
 discussing: S15, S16, which make this point for workshops. The opening on
 confidentiality and the session timings: practitioner judgment.
+What it can't tell you and what each partner can act on: practitioner
+judgment, informed by the 2026-12-23 comparison with Dr. Morgan's method
+guidance.

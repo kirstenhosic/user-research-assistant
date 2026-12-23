@@ -100,7 +100,7 @@ about].*
 
 6. When you [something they did, described neutrally], what were you
    looking for?
-7. What was the hardest part?
+7. Tell me about the hardest part.
 8. Was anything different from what you expected?
 9. Overall, how was that compared to how you do it now?
 10. Anything you expected to find and didn't?
@@ -120,6 +120,17 @@ about].*
 
 Take notes in the note-taking sheet (`templates/notes-sheet.md`), or the
 observer sheet below for task results.
+
+### Moderator reminders
+
+Take this into the room.
+
+- Don't help. Answer a question with a question: "What would you expect
+  it to do?"
+- Probe judgment words when they come up: easy, confusing, fine,
+  intuitive. "What do you mean by fine?"
+- Wait a few seconds after they stop talking before you speak.
+- Ask follow-ups after the task, not during it.
 
 ## Observer sheet
 

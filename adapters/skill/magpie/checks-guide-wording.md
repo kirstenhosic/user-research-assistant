@@ -30,6 +30,26 @@ researcher's own included. For each item that fails, say which rule it broke and
     ready: *"What happened next?"*, *"Can you show me?"*, *"What did you do
     instead?"*
 
+11. **Asks them to design.** *"What would you change?"* or *"What's
+    missing?"* hands the job to someone who can't see the constraints. →
+    *"What got in the way? What did you do instead?"*
+12. **Asks them to explain their own decision.** *"Why did you choose
+    that?"* gets a plausible theory, not the reason. → *"What was going on
+    when you chose it?"* A "what was behind that?" probe on a story in
+    play is fine.
+13. **No time bound on the episode.** *"Tell me about a time you…"*
+    invites the tidiest story they have. → *"Think about the last time
+    you… When was that?"*
+14. **A judgment word left unprobed.** When a question or a likely answer
+    turns on easy, hard, simple, confusing, intuitive, fine or
+    frustrating, the probe *"What do you mean by ___?"* is written under
+    it.
+15. **The same thing asked twice** in different words, with no note
+    saying the second angle is on purpose. Cut one.
+
+Main questions open with Tell me about, Explain, Describe or Walk me
+through wherever they can; it's the easiest way to pass rules 1 to 5.
+
 ## Conversation flow
 
 - **It sounds like a person talking.** The opening, the warm-up, every
@@ -46,6 +66,10 @@ researcher's own included. For each item that fails, say which rule it broke and
 - **General before specific.** Broad questions about their work come
   before questions about one screen or feature, so the specific doesn't
   narrow what they tell you about the general.
+- **Unprompted first, shown last.** Nothing is shown and no feature is
+  named until the questions about their own work and needs are done. A
+  section that shows a design or concept comes last and is labeled as
+  reactions (stated preference).
 - **Nothing gives away what comes later.** A question or task that names
   a feature you'll ask about unprompted later goes after that question.
 
@@ -57,14 +81,21 @@ researcher's own included. For each item that fails, say which rule it broke and
 - The hardest or most sensitive questions come after rapport, not first.
 - The guide is timed, and the items that matter most come before the
   halfway point.
+- The main questions fit the session: about 4 to 6 in 30 minutes, 6 to 8
+  in 45 and 8 to 12 in 60 for an interview, and 4 to 6 tasks in 45
+  minutes for a usability test (`methods-interviews.md`, "How many
+  questions fit"). Follow-ups under a main question don't count.
+- A moderator reminders block closes the guide.
 - For usability tests: tasks are scenarios ("you want to…") not
   instructions ("click the…"), and each has a written success criterion.
 
 ## Basis
 
 Practitioner judgment, consistent with widely published interviewing
-guidance. Sources will be added to `sources.md` as they are checked.
+guidance. Rules 11 to 15, the openers, unprompted first and the question
+counts were informed by the 2026-12-23 comparison with Dr. Morgan's
+guide checks. Sources will be added to `sources.md` as they are checked.
 
 ---
 
-Part of Magpie version 2026-11-20, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.
+Part of Magpie version 2026-12-23, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.

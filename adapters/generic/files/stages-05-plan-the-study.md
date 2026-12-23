@@ -28,7 +28,8 @@ are.
 - The research questions and hypotheses.
 - Who the participants are. Propose how many from the method rather
   than asking.
-- Where participants will come from.
+- Where participants will come from, if stage 4 didn't settle it, and
+  how long that took last time.
 - The team's rules for consent and recordings (for example a standard
   form, where recordings are kept, for how long).
 - Incentives, if stage 4 didn't settle them.
@@ -69,7 +70,9 @@ from scratch goes stage by stage").
    anyone who might be vulnerable, say what extra care is taken. This is a
    red flag if missing.
 5. **Set the timeline backwards from the decision deadline.** Readout date
-   first, then analysis, then sessions, then recruiting. If it doesn't fit,
+   first, then analysis, then sessions, then recruiting, at the speed
+   the route really runs (weeks through gatekeepers, not days), with the
+   second route from stage 4 in the plan if the first one slips. If it doesn't fit,
    use the smallest-study moves in `lenses-minimum-viable-rigor.md` first,
    since they save time without weakening the answer. Any cut that does
    weaken it goes under trade-offs with what it costs.
@@ -81,7 +84,21 @@ from scratch goes stage by stage").
 7. **If an AI tool will moderate sessions,** schedule the first-three-
    transcript audit in the timeline, with a stop point before the rest of
    the sessions run. `checks-ai-assisted-research.md`, section 1.
-8. **Name the risks.** Pull every skipped challenge from the record into the
+8. **Set the evidence bar before fieldwork.** In the plan's Approach
+   section, for each option in the decision, write one line on what the
+   team would need to see to choose it ("Build the wizard if most
+   stalled teams stop at the same setup step and say why in setup terms;
+   choose the longer trial if teams that stopped were still evaluating
+   when the trial ended"). Draft the lines yourself from the record and
+   show them with the plan; the researcher and the decision owner can
+   change them, and they're never asked as a new required question.
+   Written before the sessions, the lines keep the readout honest: a
+   result that matches no line is said to, not fitted to one afterwards.
+9. **Say what each partner will have at the end.** Under the research
+   questions, a line each for product, design and engineering (and
+   leadership, where they decide) on what they'll be able to act on,
+   from the method guide's "What each partner can act on".
+10. **Name the risks.** Pull every skipped challenge from the record into the
    plan's risks section, plus anything new.
 
 ## What to draft
@@ -119,4 +136,4 @@ would you miss without them?"
 
 ---
 
-Part of Magpie version 2026-11-20, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.
+Part of Magpie version 2026-12-23, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.

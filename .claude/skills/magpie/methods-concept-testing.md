@@ -20,6 +20,24 @@ they have, how they'd fit it into their work, and what would stop them.
 - The concept is so vague participants would be reacting to the drawing,
   not the idea.
 
+## What it can't tell you
+
+Put these lines in the plan's Approach section as written.
+
+- **Whether people will adopt or pay.** Reactions in a session are stated
+  preference, and they run kind to the researcher's face.
+- **Whether they can use it.** A concept isn't a working design.
+- **How many people want it.** A dozen sessions show the range of
+  reactions and the reasons, not how common each one is.
+
+## Recruiting reality
+
+Recruit people who have the problem the concept solves, shown by recent
+behavior, and find out how long that took last time. Through gatekeepers,
+expect weeks; name a second route. People who do the same job elsewhere
+are a fair stand-in for reactions to the idea, not to this product's
+setting or data; label them.
+
 ## What to show
 
 Pick the lightest form that carries the idea, and show every concept at
@@ -54,7 +72,9 @@ what's being tested.
    "What would make you not bother?"
 4. If several concepts: the same questions for each, then "If you could
    only have one…" and why.
-5. Close: what's missing, what they'd want to know before using it.
+5. Close: what they would still have to do some other way, and what
+   they'd want to know before using it. Don't ask what's missing or what
+   they'd change; that asks them to design.
 
 ## Ask about the past, not the future
 
@@ -111,6 +131,15 @@ clicked.
 - Concepts shown at the same level of polish, so polish isn't the
   variable.
 - Noting the questions participants ask; they reveal the gaps.
+
+## What each partner can act on
+
+- **Product:** which problem the concept solves for whom, what it would
+  replace today, and what people said they'd need before they'd try it.
+- **Design:** which parts people understood without help, which they
+  misread, and their words for the idea.
+- **Engineering:** the setups, integrations and data people assumed it
+  would work with.
 
 ## Analysis
 
@@ -172,7 +201,10 @@ survey after the message in remote tests, agreed moderator guidance in
 person; repeated exposure frustrates people; not a standalone method).
 The honest message after the click, the fixed short run and the agreed
 bar: practitioner judgment; S99 does not cover them.
+What it can't tell you, recruiting reality and what each partner can act on:
+practitioner judgment, informed by the 2026-12-23 comparison with Dr.
+Morgan's method guidance.
 
 ---
 
-Part of Magpie version 2026-11-20, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.
+Part of Magpie version 2026-12-23, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.

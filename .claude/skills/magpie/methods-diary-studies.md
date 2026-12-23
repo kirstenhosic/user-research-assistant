@@ -19,6 +19,16 @@ weeks, as it happens rather than from memory.
   interviews.
 - Participants won't have the time or the motivation to keep it up.
 
+## What it can't tell you
+
+Put these lines in the plan's Approach section as written.
+
+- **Everything that happened.** Entries are what people remembered and
+  chose to record; busy days and bad moments are under-recorded.
+- **How common something is** across all users, from a small panel.
+- **Why, without follow-up.** Entries say what happened; a short
+  interview after the study gets the reasons.
+
 ## Sample
 
 - Five to twelve people for a small, focused study; twelve to thirty for a
@@ -161,6 +171,15 @@ for your participants or your team, say why and I'll rework it."
 - The researcher reads entries as they arrive and adjusts prompts if
   they're not working.
 
+## What each partner can act on
+
+- **Product:** how often the behavior came up for these people (as
+  recorded), and what it led to over the weeks.
+- **Design:** the moments people reached for the product or gave up on
+  it, in their words, and what was around them at the time.
+- **Engineering:** the devices, settings and failures that came up in
+  the entries.
+
 ## Analysis
 
 Timeline per participant, then patterns across: triggers, frequency,
@@ -246,7 +265,10 @@ are personal data; consent covers what's collected, stored and shared;
 approved storage, limited access, blurring personal data in screenshots
 and clips). The format descriptions, the choosing steps and the analysis
 sums: practitioner judgment.
+What it can't tell you and what each partner can act on: practitioner
+judgment, informed by the 2026-12-23 comparison with Dr. Morgan's method
+guidance.
 
 ---
 
-Part of Magpie version 2026-11-20, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.
+Part of Magpie version 2026-12-23, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.

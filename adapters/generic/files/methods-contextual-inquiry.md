@@ -22,6 +22,16 @@ how to choose between them.
   practice.
 - The decision is due in days. This takes time to arrange and to digest.
 
+## What it can't tell you
+
+Put these lines in the plan's Approach section as written.
+
+- **How common what you saw is.** A handful of visits shows what happens
+  in those places.
+- **What people do when nobody is watching.** Being observed changes
+  behavior, most at the start of a visit.
+- **What people want next.** It shows current practice, not future needs.
+
 ## Sample
 
 - Four to eight sessions for one role. Each session is rich; fewer is often
@@ -86,6 +96,15 @@ steps only some have, and the breakdowns that repeat (stage 7).
 - Capture breakdowns: the moments where the work stalled or the person
   improvised.
 
+## What each partner can act on
+
+- **Product:** the job as it's done today, the workarounds, and what they
+  cost people in time or risk.
+- **Design:** the steps in order, the tools and paper beside the product,
+  the interruptions, and where people switch between them.
+- **Engineering:** the setup seen (devices, network, permissions, other
+  systems, data sizes) and the failures people work around.
+
 ## Analysis
 
 Map the workflow as it actually runs, with the tools and people involved
@@ -143,7 +162,10 @@ a small sample of people qualified in the work); S52 (definition); S33
 (contextual inquiry as one kind of field study). The sample range, the
 session length, the remote section, the team interpretation and the
 observation-sheet columns: practitioner judgment.
+What it can't tell you and what each partner can act on: practitioner
+judgment, informed by the 2026-12-23 comparison with Dr. Morgan's method
+guidance.
 
 ---
 
-Part of Magpie version 2026-11-20, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.
+Part of Magpie version 2026-12-23, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.

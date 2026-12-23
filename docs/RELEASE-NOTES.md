@@ -9,6 +9,34 @@ person using Magpie. Leave out file names, test names, rule numbers,
 pull request numbers and other tools. Keep credits to the people whose
 ideas Magpie uses.
 
+## 2026-12-23
+
+- Interview and usability guides are tighter and easier to act on. They
+  fit the session (about six to eight main questions in 45 minutes),
+  start each topic from a recent, specific event, ask about people's
+  own work before showing a prototype, never ask participants to design,
+  and end with a short list of reminders for the moderator. Each guide
+  checks that product, design and engineering will all get something
+  they can use.
+- Plans are more realistic about recruiting. Magpie asks how you reach
+  participants and how long it took last time, says who that route
+  leaves out, and suggests a second route when the first is slow.
+- When choosing a method, Magpie shows a short table of the options it
+  weighed, including deciding with what you already have. Plans say,
+  before the sessions, what the team would need to see to choose each
+  option. These ideas come from the OUR.ai WG-01 playbook (Brooke White,
+  Sean Thompson, Catherine Lovazzano and colleagues).
+- Before a survey is written, Magpie checks that a survey can support
+  the claim the team wants to make. This comes from the OUR.ai WG-04
+  survey suitability gate (Carl J. Pearson and colleagues).
+- When you push back, Magpie changes its advice when you bring new
+  facts, and explains its reasons when the pushback is a preference,
+  with a way to meet the need behind it.
+- Magpie asks fewer needless questions. It stops asking about things you
+  said you'll check, invites a counter once per stage, keeps its opening
+  line short, and asks only for your review when you say it's your last
+  message. The steps where you do the thinking are unchanged.
+
 ## 2026-11-20
 
 - When you mention evidence without the details behind it, such as

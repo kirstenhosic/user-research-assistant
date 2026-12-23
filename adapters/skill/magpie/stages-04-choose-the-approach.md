@@ -28,7 +28,8 @@ long the study can take.
 - When findings are due (the decision date is in the record from stage
   3; the study needs to end before it).
 - Budget, including incentives and tools.
-- How the team can reach participants.
+- How the team can reach participants, how long it took last time, and
+  who picks them (an account manager, a panel, the team itself).
 - Tools available for sessions, surveys or analysis.
 - Any method someone expects or has ruled out.
 - Partner data the team can get (analytics, support, sales).
@@ -144,9 +145,28 @@ say why they'd keep it. A pick that fits goes straight to the approach.
    suggest a companion the time and the rigor allow (step 9); one method
    done well beats two done thinly. The researcher decides.
 6. **Name what it can't tell you.** Every method has a blind spot. Write it
-   under trade-offs so nobody is surprised at the readout.
+   under trade-offs so nobody is surprised at the readout, using the
+   method guide's "What it can't tell you" lines where it has them.
+6a. **Check the team can run it** (`methods-interviews.md`, "Recruiting
+   reality"). Whether a method fits and whether the team can run it are
+   separate questions. From how the team reaches participants, say in a
+   line how long recruiting will take and who it leaves out: gatekeepers
+   such as account managers mean weeks and a sample shaped by who they
+   pick, and people who are hard to schedule (on call, senior, clinical)
+   cancel. When the main route is slow or biased, name a second one (an
+   invitation in the product, a support or community list, people who do
+   the same job elsewhere as a labeled stand-in). When the team has a
+   route Magpie didn't know about, such as real use behind a feature flag
+   or logs, weigh it in step 2.
 7. **Show the reasoning and invite a counter** (`operating.md`, "Show the
-   reasoning"). Under the recommendation, in a few plain lines: how the
+   reasoning"). Start with a short table of the options weighed: the
+   recommendation, the backup, the researcher's own pick where it
+   differs, and "decide on what we have now". One row each, with four
+   columns: what the team will have at the end, what it can't answer,
+   the main risk, and whether it fits the time, budget and route to
+   participants. "Decide on what we have now" is a real option when the
+   risk is low and the evidence is there; say what deciding without a
+   study would cost. Then, in a few plain lines: how the
    four answers from step 1 point to this method; the cheaper options you
    ruled out and why; what the method can't tell them; why the backup is
    second. Add one line on what the team will have at the end, in words
@@ -155,12 +175,15 @@ say why they'd keep it. A pick that fits goes straight to the approach.
    flow"). If someone outside the study asked for a different method,
    these lines are what to share with them. Where your approach differs
    from their pick, say where in a line, next to their own reasons. Then,
-   as an optional item in the questions section: "Would you change any
-   of these calls, and why? I'll rework it with your reasoning.
-   (optional)" A counter is new input: rework the choice with their
-   reasoning, or say in a line or two why you'd keep it. Their call
-   stands; a method they keep against your advice goes in with its blind
-   spot under trade-offs, and no log entry.
+   as an optional item in the questions section, name the call you're
+   least sure of and invite a counter on it: "The call I'm least sure of
+   is [call], because [reason]. Would you change it, or any other, and
+   why? (optional)" Answer a counter as `operating.md`, "When the
+   researcher pushes back", says: new facts change the recommendation;
+   a preference or someone's wish gets the reason in a line and a way to
+   meet the need behind it. Their call stands; a method they keep against
+   your advice goes in with its blind spot under trade-offs, and no log
+   entry.
 8. **Size the sample roughly.** Enough to see a pattern for the decision at
    hand, not a magic number. For qualitative work, say what "enough" looks
    like (for example, "when the last three sessions add nothing new").
@@ -200,7 +223,11 @@ watching them do step 3 tell you that the survey can't?"
   stands, and the setting.
 - One method chosen, with the reason written down, and a companion
   suggested or not needed.
-- What the team will get is written in a line.
+- What the team will get is written in a line, and the options weighed
+  are in the comparison table, "decide on what we have now" included.
+- How participants will be reached, how long that takes and who it
+  leaves out is written, with a second route where the main one is slow
+  or biased.
 - Sample sized and described.
 - The rigor fits the decision risk and stays above the floor, or the gap
   is named with a smaller question offered.
@@ -221,7 +248,10 @@ watching them do step 3 tell you that the survey can't?"
 - A large study for a decision that's cheap to undo.
 - Cutting below the floor to hit a deadline, and finding out at the
   readout.
+- A method that fits on paper and can't be run: sessions with on-call
+  engineers who cancel, or six weeks of recruiting through account
+  managers for a decision due in five.
 
 ---
 
-Part of Magpie version 2026-11-20, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.
+Part of Magpie version 2026-12-23, made by Kirsten Hosic (https://github.com/kirstenhosic/user-research-assistant). MIT License.
