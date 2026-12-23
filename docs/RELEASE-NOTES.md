@@ -24,11 +24,17 @@ ideas Magpie uses.
 - When choosing a method, Magpie shows a short table of the options it
   weighed, including deciding with what you already have. Plans say,
   before the sessions, what the team would need to see to choose each
-  option. These ideas come from the OUR.ai WG-01 playbook (Brooke White,
-  Sean Thompson, Catherine Lovazzano and colleagues).
+  option. These ideas are adapted from the WG-01 playbook, created by
+  Brooke White, Sean Thompson and Catherine Lovazzano, with
+  contributions from Samson Ho, Marja Germans Gard and Julian Jordan,
+  through Open User Research (OUR.ai) Working Group 01, licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - Before a survey is written, Magpie checks that a survey can support
-  the claim the team wants to make. This comes from the OUR.ai WG-04
-  survey suitability gate (Carl J. Pearson and colleagues).
+  the claim the team wants to make. This is adapted from the Survey
+  Suitability Gate by C. J. Pearson, A. Guliaeva, D. Vasc, R. Sagi,
+  N. Bonoff, V. Chen, J. Berg, O. Hughes and S. Leong, through Open User
+  Research (OUR.ai) Working Group 04, licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - When you push back, Magpie changes its advice when you bring new
   facts, and explains its reasons when the pushback is a preference,
   with a way to meet the need behind it.

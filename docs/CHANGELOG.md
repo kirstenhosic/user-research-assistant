@@ -15,6 +15,12 @@ bar adapt the OUR.ai WG-01 playbook (S109), and the survey check adapts
 the OUR.ai WG-04 survey suitability gate (S110), both CC BY 4.0, with
 changes.
 
+- Credits for the OUR.ai sources follow the OUR.ai attribution
+  framework: S109 and S110 say "through Open User Research (OUR.ai)
+  Working Group 01/04" and link CC BY 4.0 to the license, and the
+  release notes name every author instead of "and colleagues". The
+  release-notes check now allows a license name such as "CC BY 4.0".
+
 - Guides fit the session and give each partner something to act on.
   The interview guide gains "What it can and can't tell you" (put in
   the plan as written), "Recruiting reality", "How many questions fit"
