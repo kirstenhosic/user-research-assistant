@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-24
+
+Make it easier to see that Magpie does single tasks. Raised by a user
+who read the skill folder and suggested splitting Magpie into separate
+skills so they could pick one per task.
+
+- The skill description now says Magpie works for a whole study or for
+  one task at any step, and names the common ones, so an AI tool picks
+  it for a single task.
+- The skill's opening says the other files are parts of one skill, not
+  separate skills, and that the researcher can start at any step.
+- README: a new "Just want one task?" section with what to say and
+  where Magpie starts, and why Magpie is one skill.
+
 ## 2026-12-23
 
 Better research plans, method choice and guides, and fewer needless

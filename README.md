@@ -38,6 +38,7 @@ you.
 Reference:
 
 - [What you get](#what-you-get)
+- [Just want one task?](#just-want-one-task)
 - [The stages](#the-stages)
 - [Methods it covers](#methods-it-covers)
 - [Shortcuts you can type](#shortcuts-you-can-type)
@@ -598,6 +599,25 @@ For everything Magpie makes, see [What you get](#what-you-get).
   impact: what you did, what changed because of it, and the business
   results. It pushes back when a claim goes further than the evidence,
   and it never adds a number nobody gave you.
+
+## Just want one task?
+
+You don't have to run a whole study. Tell Magpie the one thing you need
+and it starts at that step. It asks only for what that step rests on,
+such as the decision the work is for.
+
+| You say | Magpie starts at |
+| --- | --- |
+| "Which method should I use for this?" | Choosing the approach |
+| "Help me write research questions for this brief" | Framing the problem |
+| "Review my interview guide" or "Draft a survey" | Drafting the guide |
+| "Help me analyze these transcripts" | Analysis |
+| "Turn these findings into a readout" | The readout and report |
+
+Magpie is one skill on purpose. The steps share one set of rules and
+one study record, so your guide still ties back to your research
+questions and your findings still tie back to the decision. The files
+you see inside the skill folder are its parts, not separate skills.
 
 ## The stages
 

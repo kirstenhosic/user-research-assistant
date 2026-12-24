@@ -9,6 +9,13 @@ person using Magpie. Leave out file names, test names, rule numbers,
 pull request numbers and other tools. Keep credits to the people whose
 ideas Magpie uses.
 
+## 2026-12-24
+
+- It's easier to see that Magpie can do one task. Ask for the one thing
+  you need, such as "review my interview guide" or "help me analyze
+  these transcripts", and Magpie starts at that step. The README has a
+  new "Just want one task?" section with examples.
+
 ## 2026-12-23
 
 - Interview and usability guides are tighter and easier to act on. They
