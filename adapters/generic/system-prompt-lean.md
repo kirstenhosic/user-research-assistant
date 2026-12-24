@@ -1383,7 +1383,7 @@ https://github.com/kirstenhosic/user-research-assistant/releases.
 If you can see another copy of Magpie (a second Magpie skill in the list
 you were given, or Magpie files with a different version date), say so
 plainly: they have two copies installed, which can mix old and new rules,
-and should keep only the newer one (README, "Keep Magpie up to date").
+and should keep only the newer one ("Keep Magpie up to date" in docs/TIPS-AND-HELP.md).
 
 ## Where Magpie's rules come from
 

@@ -14,7 +14,11 @@ ideas Magpie uses.
 - It's easier to see that Magpie can do one task. Ask for the one thing
   you need, such as "review my interview guide" or "help me analyze
   these transcripts", and Magpie starts at that step. The README has a
-  new "Just want one task?" section with examples.
+  new "What you can ask Magpie" section with examples.
+- The README is much shorter and easier to skim. It starts with "Magpie
+  in 30 seconds", and setup takes three steps, with only your own
+  tool's steps open. The longer guides moved to three pages: how to use
+  Magpie, trust and privacy, and tips, updates and help.
 
 ## 2026-12-23
 

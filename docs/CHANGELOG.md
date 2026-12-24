@@ -14,6 +14,25 @@ skills so they could pick one per task.
 - README: a new "Just want one task?" section with what to say and
   where Magpie starts, and why Magpie is one skill.
 
+README made easy to skim. Raised by Kirsten Hosic, who noticed people
+only glance at the README because it's long (about 8,700 words).
+
+- The README is now a short front page: a "Magpie in 30 seconds" box,
+  a jump bar, the video (with the voice credit for Prabarna Ganguly),
+  setup in three steps with each tool's steps in a fold-out section,
+  "What you can ask Magpie" (the one-task table, three steps and the
+  five most useful shortcuts), "Using Magpie at work", one-line "What
+  makes Magpie different" points with the example in a fold-out,
+  "Before you rely on Magpie", a "Learn more" table, and the thanks,
+  credit and license sections.
+- Everything else moved, unchanged, to three pages: `docs/GUIDE.md`
+  (how Magpie works, the stages, methods, what you get, all shortcuts,
+  picking up where you left off), `docs/TRUST-AND-PRIVACY.md` (Can I
+  trust it? and privacy) and `docs/TIPS-AND-HELP.md` (getting more from
+  Magpie, when something goes wrong, keeping it up to date). The
+  "Just want one task?" section became "What you can ask Magpie".
+- Links in `SECURITY.md` and `core/operating.md` point to the new pages.
+
 ## 2026-12-23
 
 Better research plans, method choice and guides, and fewer needless
